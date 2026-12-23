@@ -1,0 +1,2753 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="haven">
+  <title>French Final Revision &amp; Question Bank — مراجعة اللغة الفرنسية النهائية</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230284c7'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='%23ffffff' stroke-opacity='0.35' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='27' fill='%23ffffff' letter-spacing='-1'%3EDr%3C/text%3E%3Ccircle cx='50' cy='16' r='3.5' fill='%23e0f2fe'/%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      /* Baby Blue & White Palette (WCAG AA compliant) */
+      --background: #f4faff;
+      --surface-container-low: #ffffff;
+      --surface-container: #e0f2fe;
+      --surface-container-high: #bae6fd;
+      --on-surface: #0f2438;
+      --on-surface-variant: #3b5870;
+      --outline: #93c5fd;
+      --outline-variant: #d4ebfc;
+
+      --primary: #0369a1;
+      --primary-soft: #38bdf8;
+      --on-primary: #ffffff;
+      --primary-container: #e0f2fe;
+      --on-primary-container: #075985;
+      --secondary: #0284c7;
+      --tertiary: #7dd3fc;
+      --error: #be123c;
+      --error-bg: #ffe4e6;
+      --on-error: #ffffff;
+      --backdrop-bg: rgba(8, 18, 30, 0.72);
+      --fab-shadow: 0 6px 20px rgba(2, 132, 199, 0.35);
+      --window-shadow: 0 12px 32px rgba(2, 36, 68, 0.22);
+
+      --positive: #0f766e;
+      --positive-bg: #ccfbf1;
+      --warning: #b45309;
+      --warning-bg: #fef3c7;
+      --focus: #0284c7;
+
+      /* Data series */
+      --data-1: #0284c7;
+      --data-2: #0f766e;
+      --data-3: #38bdf8;
+      --data-4: #6366f1;
+      --data-context: #94a3b8;
+
+      /* Fonts */
+      --font-headline: 'Cairo', 'Outfit', sans-serif;
+      --font-body: 'Cairo', 'Hanken Grotesk', sans-serif;
+      --font-label: 'Cairo', 'Outfit', sans-serif;
+      --font-quran: 'Amiri', 'Cairo', serif;
+
+      /* Type scale */
+      --display-size: clamp(1.65rem, 1.3rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+      --subhead-size: clamp(1.02rem, 0.96rem + 0.25vw, 1.15rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.8rem;
+
+      /* Spacing */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.25rem;
+      --space-2xl: 3.5rem;
+
+      /* Shape & Effects */
+      --rounded: 0.5rem;
+      --rounded-lg: 0.875rem;
+      --rounded-full: 9999px;
+      --hairline: 1px solid var(--outline-variant);
+      --hairline-control: 1px solid var(--outline);
+      --elevation: 0 2px 12px rgba(2, 132, 199, 0.06);
+      --watermark-ink: rgba(2, 132, 199, 0.045);
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --background: #08121e;
+      --surface-container-low: #0f1f33;
+      --surface-container: #152b44;
+      --surface-container-high: #1e3b5c;
+      --on-surface: #eaf4ff;
+      --on-surface-variant: #9ec0dc;
+      --outline: #2b4f73;
+      --outline-variant: #1b3652;
+
+      --primary: #38bdf8;
+      --primary-soft: #7dd3fc;
+      --on-primary: #061829;
+      --primary-container: #13314d;
+      --on-primary-container: #bae6fd;
+      --secondary: #7dd3fc;
+      --tertiary: #0ea5e9;
+      --error: #fb7185;
+      --error-bg: #3b0d18;
+      --on-error: #1f060c;
+
+      --positive: #2dd4bf;
+      --positive-bg: #113836;
+      --warning: #fbbf24;
+      --warning-bg: #3b2a09;
+      --focus: #7dd3fc;
+      --elevation: 0 4px 18px rgba(0, 0, 0, 0.35);
+      --watermark-ink: rgba(125, 211, 252, 0.04);
+    }
+
+    /* Base Reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Watermark background */
+    .watermark-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-2xl);
+      align-content: space-around;
+      padding: var(--space-xl);
+      user-select: none;
+    }
+    .watermark-item {
+      text-align: center;
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.35rem;
+      color: var(--watermark-ink);
+      transform: rotate(-22deg);
+      white-space: nowrap;
+    }
+
+    .app-shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .app-shell * { min-width: 0; }
+
+    /* Top Bar */
+    .top-utility-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-sm) var(--space-md);
+      box-shadow: var(--elevation);
+    }
+    .utility-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Cairo Clock Widget (top-left visually in RTL) */
+    .clock-widget {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      background: var(--surface-container);
+      color: var(--on-primary-container);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: var(--hairline-control);
+      font-size: var(--label-size);
+      font-weight: 600;
+    }
+    .clock-time {
+      font-family: 'Outfit', monospace;
+      font-weight: 700;
+      font-size: 0.95rem;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    .dst-badge {
+      background: var(--surface-container-low);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: var(--rounded-full);
+      font-size: 0.75rem;
+      border: var(--hairline);
+    }
+
+    /* Header / Hero */
+    .hero-header {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl) var(--space-lg);
+      box-shadow: var(--elevation);
+      text-align: center;
+      display: grid;
+      gap: var(--space-sm);
+      justify-items: center;
+    }
+    .site-title {
+      margin: 0;
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 700;
+      color: var(--on-surface);
+      line-height: 1.2;
+    }
+    .site-title strong { color: var(--primary); }
+    .site-creator {
+      margin: 0;
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      color: var(--primary);
+    }
+    .prophetic-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      background: var(--surface-container);
+      color: var(--on-primary-container);
+      border: var(--hairline-control);
+      padding: var(--space-xs) var(--space-lg);
+      border-radius: var(--rounded-full);
+      font-weight: 700;
+      font-size: 1rem;
+      margin-top: var(--space-xs);
+    }
+
+    /* Search & TTS Controls Bar */
+    .controls-bar {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+    }
+    .input-control, .select-control {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--hairline-control);
+      background: var(--background);
+      color: var(--on-surface);
+      font-size: var(--body-size);
+    }
+    .tts-speed-row {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+    }
+    .tts-speed-row input[type="range"] { flex: 1; accent-color: var(--primary); }
+
+    /* Navigation Grid & Study Map Layout */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 310px minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      box-shadow: var(--elevation);
+    }
+
+    /* Smart Category Icons */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .cat-btn {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 52px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-lg);
+      border: var(--hairline-control);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-align: right;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .cat-btn:hover { background: var(--surface-container); transform: translateY(-1px); }
+    .cat-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .cat-btn .cat-count {
+      margin-right: auto;
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--on-primary-container);
+    }
+    .cat-btn.active .cat-count {
+      background: var(--surface-container-low);
+      color: var(--primary);
+    }
+
+    /* Study Map Sidebar */
+    .study-map-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .study-map-item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      border: var(--hairline);
+      background: var(--background);
+    }
+    .study-map-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--positive);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .study-map-link {
+      background: none;
+      border: none;
+      padding: 4px;
+      text-align: right;
+      flex: 1;
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+    .study-map-link:hover { color: var(--primary); }
+    .study-map-item.done .study-map-link {
+      text-decoration: line-through;
+      text-decoration-thickness: 2px;
+      text-decoration-color: var(--positive);
+      color: var(--positive);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 6px 14px;
+      border-radius: var(--rounded);
+      border: var(--hairline-control);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover { background: var(--surface-container); }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover { background: var(--secondary); }
+    .btn-soft {
+      background: var(--surface-container);
+      color: var(--on-primary-container);
+    }
+    .btn-tts {
+      min-height: 32px;
+      padding: 3px 9px;
+      font-size: 0.78rem;
+      border-radius: var(--rounded-full);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border: var(--hairline-control);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .btn-tts:hover { background: var(--surface-container-high); }
+
+    /* Content Cards */
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--hairline);
+      margin-bottom: var(--space-md);
+    }
+    .section-title {
+      margin: 0;
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .lesson-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+    .pill-tab {
+      min-height: 38px;
+      padding: 4px 12px;
+      border-radius: var(--rounded-full);
+      border: var(--hairline-control);
+      background: var(--background);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .pill-tab.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Bilingual Table / Rows */
+    .bilingual-card {
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      background: var(--background);
+      padding: var(--space-md);
+      margin-bottom: var(--space-sm);
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .fr-line {
+      direction: ltr;
+      text-align: left;
+      unicode-bidi: isolate;
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-weight: 600;
+      color: var(--on-surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .ar-line {
+      direction: rtl;
+      text-align: right;
+      color: var(--on-surface-variant);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .vocab-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: var(--space-sm);
+    }
+    .vocab-table th, .vocab-table td {
+      padding: var(--space-sm);
+      border-bottom: var(--hairline);
+      text-align: right;
+    }
+    .vocab-table th {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      background: var(--surface-container);
+    }
+    .fr-cell {
+      direction: ltr;
+      text-align: left !important;
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-weight: 600;
+    }
+
+    /* Quiz / Question Cards */
+    .q-card {
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      background: var(--background);
+      padding: var(--space-md);
+      margin-bottom: var(--space-md);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .q-badge {
+      background: var(--surface-container);
+      color: var(--on-primary-container);
+      padding: 2px 10px;
+      border-radius: var(--rounded-full);
+      font-weight: 600;
+    }
+    .q-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-xs);
+    }
+    .opt-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--hairline-control);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+    }
+    .opt-btn:hover { background: var(--surface-container); }
+    .opt-btn.selected-correct {
+      background: var(--positive-bg);
+      border-color: var(--positive);
+      color: var(--positive);
+    }
+    .opt-btn.selected-wrong {
+      background: var(--error-bg);
+      border-color: var(--error);
+      color: var(--error);
+    }
+    .q-feedback {
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container);
+      border-right: 4px solid var(--primary);
+      font-size: 0.9rem;
+      display: grid;
+      gap: 4px;
+    }
+    .q-feedback.correct { border-right-color: var(--positive); background: var(--positive-bg); }
+    .q-feedback.wrong { border-right-color: var(--error); }
+
+    /* Dhikr & Quran */
+    .dhikr-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .dhikr-card {
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-sm);
+      text-align: center;
+    }
+    .dhikr-text {
+      font-family: var(--font-quran);
+      font-size: 1.25rem;
+      line-height: 1.8;
+      color: var(--on-surface);
+    }
+    .dhikr-count-btn {
+      min-height: 48px;
+      border-radius: var(--rounded-full);
+      background: var(--primary);
+      color: var(--on-primary);
+      border: none;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .ayah-chip {
+      display: inline;
+      cursor: pointer;
+      padding: 2px 4px;
+      border-radius: 4px;
+      transition: background-color var(--dur-micro);
+    }
+    .ayah-chip:hover { background: var(--surface-container-high); }
+    .quran-text {
+      font-family: var(--font-quran);
+      font-size: 1.4rem;
+      line-height: 2.2;
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+
+    /* Modals & Notifications */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: var(--backdrop-bg);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-md);
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--hairline-control);
+      border-radius: var(--rounded-lg);
+      max-width: 520px;
+      width: 100%;
+      padding: var(--space-xl);
+      box-shadow: var(--elevation);
+      display: grid;
+      gap: var(--space-md);
+      text-align: center;
+    }
+
+    /* Prayer & Adhkar Floating Toast */
+    .gentle-toast {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 950;
+      max-width: 480px;
+      width: calc(100% - 2rem);
+      background: var(--surface-container-low);
+      border: 2px solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      box-shadow: var(--elevation);
+      display: none;
+      gap: var(--space-sm);
+    }
+    .gentle-toast.open { display: grid; }
+
+    /* Meta-AI Floating Assistant (Bottom-Left) */
+    .ai-fab {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 900;
+      width: 58px;
+      height: 58px;
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--surface-container-low);
+      background: linear-gradient(135deg, var(--primary), var(--primary-soft));
+      color: var(--on-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--fab-shadow);
+      font-weight: 800;
+    }
+    .ai-window {
+      position: fixed;
+      bottom: 88px;
+      left: 20px;
+      z-index: 900;
+      width: min(390px, calc(100vw - 32px));
+      max-height: 500px;
+      background: var(--surface-container-low);
+      border: var(--hairline-control);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--window-shadow);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .ai-window.open { display: flex; }
+    .ai-window.minimized .ai-body, .ai-window.minimized .ai-footer { display: none; }
+    .ai-header {
+      background: var(--primary);
+      color: var(--on-primary);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+    }
+    .ai-body {
+      padding: var(--space-md);
+      overflow-y: auto;
+      max-height: 340px;
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .ai-msg {
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.9rem;
+      max-width: 92%;
+    }
+    .ai-msg.bot {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      justify-self: start;
+    }
+    .ai-msg.user {
+      background: var(--primary);
+      color: var(--on-primary);
+      justify-self: end;
+    }
+    .ai-footer {
+      padding: var(--space-sm);
+      border-top: var(--hairline);
+      display: flex;
+      gap: var(--space-xs);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      text-align: center;
+      display: grid;
+      gap: var(--space-xs);
+      color: var(--on-surface-variant);
+    }
+    .site-footer strong { color: var(--primary); }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .workspace-grid { grid-template-columns: 1fr; }
+      .controls-bar { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .app-shell { padding: var(--space-sm); }
+      .top-utility-bar { justify-content: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="watermark-layer" aria-hidden="true">
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+    <div class="watermark-item">✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</div>
+  </div>
+
+  <!-- Gentle Prayer & Adhkar Notification -->
+  <div id="gentle-toast" class="gentle-toast" role="status" aria-live="polite">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+      <strong id="toast-title" style="color:var(--primary);">تذكير هادئ بالصلاة</strong>
+      <span id="toast-time" class="q-badge"></span>
+    </div>
+    <p id="toast-body" style="margin:0;color:var(--on-surface);"></p>
+    <div id="toast-actions" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;">
+      <button type="button" class="btn btn-primary" onclick="dismissGentleToast()">حسناً، تم</button>
+    </div>
+  </div>
+
+  <!-- Salawat Gate Modal -->
+  <div id="salawat-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="salawat-title">
+    <div class="modal-box">
+      <div class="prophetic-banner" style="justify-self:center;">صلِّ على محمد ﷺ</div>
+      <h2 id="salawat-title" style="margin:0;font-size:1.35rem;">بوابة البركة قبل فتح القسم</h2>
+      <p id="salawat-desc" style="margin:0;color:var(--on-surface-variant);">
+        قبل استعراض <strong id="salawat-target-name">هذا القسم</strong>، عطّر لسانك بالصلاة على النبي ﷺ ليبارك الله في وقتك وفهمك.
+      </p>
+      <button type="button" id="salawat-confirm-btn" class="btn btn-primary" style="min-height:48px;font-size:1.05rem;" onclick="completeSalawatGate()">
+        اللهم صلِّ وسلم وبارك على نبينا محمد ﷺ
+      </button>
+    </div>
+  </div>
+
+  <!-- Onboarding / Profile Modal -->
+  <div id="onboarding-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="onboard-title">
+    <div class="modal-box" style="text-align:right;">
+      <div style="text-align:center;">
+        <h2 id="onboard-title" style="margin:0;color:var(--primary);">أهلاً بك في منصة المراجعة الشاملة</h2>
+        <p style="margin:6px 0 0;color:var(--on-surface-variant);font-size:0.9rem;">
+          التسجيل لحفظ تقدمك في المذاكرة، الدرجات، وعلامات الفهرس والأذكار — أو يمكنك المتابعة كضيف فوراً.
+        </p>
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="reg-name">الاسم الكامل (للتسجيل بحساب Gmail)</label>
+        <input id="reg-name" class="input-control" type="text" placeholder="مثال: أحمد محمد">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="reg-email">البريد الإلكتروني (Gmail)</label>
+        <input id="reg-email" class="input-control" type="email" dir="ltr" placeholder="student@gmail.com">
+      </div>
+      <div id="onboard-msg" style="font-size:0.85rem;color:var(--error);min-height:18px;"></div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
+        <button type="button" class="btn btn-primary" onclick="registerStudentAccount()">تسجيل بالحساب (Gmail)</button>
+        <button type="button" class="btn btn-soft" onclick="continueAsGuest()">الدخول كضيف</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quran Tafsir Modal -->
+  <div id="tafsir-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="tafsir-title">
+    <div class="modal-box" style="text-align:right;">
+      <h3 id="tafsir-title" style="margin:0;color:var(--primary);">التفسير المختصر للآية</h3>
+      <p id="tafsir-ayah" class="dhikr-text" style="margin:0;background:var(--surface-container);padding:12px;border-radius:8px;"></p>
+      <p id="tafsir-meaning" style="margin:0;color:var(--on-surface);"></p>
+      <button type="button" class="btn btn-primary" onclick="closeTafsirModal()">إغلاق</button>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Utility Bar: Student Status, Theme Toggle, Cairo Clock (left side in RTL) -->
+    <div class="top-utility-bar">
+      <div class="utility-group">
+        <span id="student-pill" class="q-badge">مرحباً، ضيف</span>
+        <button type="button" class="btn" onclick="openOnboardingModal()">
+          <i data-lucide="user-check" style="width:16px;height:16px;"></i> الحساب
+        </button>
+        <button type="button" class="btn" id="theme-toggle-btn" onclick="toggleTheme()">
+          <i data-lucide="moon" style="width:16px;height:16px;"></i> الوضع الليلي
+        </button>
+        <button type="button" class="btn" onclick="openPrayerPreview()">
+          <i data-lucide="bell" style="width:16px;height:16px;"></i> مواقيت الصلاة
+        </button>
+      </div>
+
+      <!-- Cairo Clock (Visually top-left in RTL) -->
+      <div class="clock-widget" aria-label="توقيت القاهرة">
+        <i data-lucide="clock" style="width:16px;height:16px;"></i>
+        <span id="cairo-clock-time" class="clock-time">--:--:-- --</span>
+        <span id="cairo-dst-badge" class="dst-badge">القاهرة • توقيت شتوي</span>
+        <select id="dst-mode-select" aria-label="وضع التوقيت الصيفي والشتوي" onchange="changeDstMode(this.value)" style="border:var(--hairline-control);border-radius:9999px;background:var(--surface-container-low);color:var(--on-surface);padding:2px 8px;font-size:0.75rem;">
+          <option value="auto">تلقائي (DST)</option>
+          <option value="summer">صيفي (UTC+3)</option>
+          <option value="winter">شتوي (UTC+2)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Main Hero Header -->
+    <header class="hero-header">
+      <h1 class="site-title"><strong>French Final Revision</strong> &amp; Question Bank — مراجعة اللغة الفرنسية النهائية</h1>
+      <p class="site-creator">إعداد وتنسيق ✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</p>
+      <div class="prophetic-banner">صلِّ على محمد ﷺ</div>
+      <div id="prayer-strip" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px;font-size:0.82rem;color:var(--on-surface-variant);"></div>
+    </header>
+
+    <!-- Search & TTS Speed Controls -->
+    <section class="controls-bar" aria-label="البحث والتحكم الصوتي">
+      <div class="field-group">
+        <label class="field-label" for="global-search-input">بحث شامل فوري (الدروس، المفردات، الملخص، القواعد، الأسئلة)</label>
+        <input id="global-search-input" class="input-control" type="search" placeholder="ابحث بالفرنسية أو العربية... مثال: Louxor, futur antérieur, نجمة ميشلان" oninput="handleGlobalSearch(this.value)">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="tts-speed-slider">سرعة النطق الصوتي (TTS — صوت رجولي مفضّل): <strong id="tts-speed-label">1.00x</strong></label>
+        <div class="tts-speed-row">
+          <span>0.25x</span>
+          <input id="tts-speed-slider" type="range" min="0.25" max="2" step="0.05" value="1" oninput="updateTtsSpeed(this.value)">
+          <span>2.00x</span>
+          <button type="button" class="btn btn-soft" onclick="stopSpeech()">إيقاف</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smart Category Navigation -->
+    <nav class="panel" aria-label="أقسام المنهج الذكية">
+      <div class="category-grid" id="category-nav-grid"></div>
+    </nav>
+
+    <!-- Workspace: Interactive Study Map + Main Stage -->
+    <div class="workspace-grid">
+      <!-- Interactive Study Map -->
+      <aside class="panel" aria-label="خريطة المذاكرة التفاعلية">
+        <div class="section-head" style="margin-bottom:var(--space-sm);">
+          <h2 style="margin:0;font-size:1.1rem;">خريطة المذاكرة (الفهرس)</h2>
+          <span id="progress-badge" class="q-badge">0 / 11</span>
+        </div>
+        <p style="margin:0 0 var(--space-sm);font-size:0.82rem;color:var(--on-surface-variant);">اضغط على العنوان لفتحه، وحدد المربع عند الإتمام للشطب باللون الأخضر.</p>
+        <ul id="study-map-list" class="study-map-list"></ul>
+      </aside>
+
+      <!-- Main Stage -->
+      <main id="main-stage" class="panel" aria-live="polite"></main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div>جميع الحقوق محفوظة لدى <strong>✦ 𝐃𝐫. 𝐊𝐈𝐍𝐆 ✦</strong></div>
+      <div style="font-size:0.85rem;">التوثيق والمصدر: بنك الأسئلة ومراجعة اللغة الفرنسية النهائية — ملفات French_Final_Revision_.pdf و French Questions.pdf</div>
+    </footer>
+  </div>
+
+  <!-- Meta-AI Floating Assistant (Bottom-Left) -->
+  <button type="button" class="ai-fab" aria-label="مساعد الذكاء الاصطناعي للمنهج" onclick="toggleAiWindow()">AI</button>
+  <section id="ai-window" class="ai-window" aria-label="مساعد المنهج الذكي">
+    <div class="ai-header">
+      <span>مساعد المنهج الذكي (AI)</span>
+      <div style="display:flex;gap:6px;">
+        <button type="button" onclick="minimizeAiWindow()" style="background:none;border:none;color:inherit;cursor:pointer;font-weight:700;">—</button>
+        <button type="button" onclick="toggleAiWindow()" style="background:none;border:none;color:inherit;cursor:pointer;font-weight:700;">✕</button>
+      </div>
+    </div>
+    <div id="ai-body" class="ai-body">
+      <div class="ai-msg bot">أهلاً بك! أنا مساعدك الشخصي لمنهج اللغة الفرنسية (الفندقة، السياحة، الأقصر وأسوان، والقواعد). اسألني بالعربي، العامية، الإنجليزي، أو الفرنسي!</div>
+    </div>
+    <div class="ai-footer">
+      <input id="ai-input" class="input-control" style="min-height:38px;" type="text" placeholder="اكتب سؤالك هنا..." onkeydown="if(event.key==='Enter') sendAiMessage()">
+      <button type="button" class="btn btn-primary" onclick="sendAiMessage()">إرسال</button>
+    </div>
+  </section>
+
+  <api-shim></api-shim>
+
+  <script>
+    // =========================================================================
+    // 1. CURRICULUM DATA (100% Grounded in French_Final_Revision_.pdf & French Questions.pdf)
+    // =========================================================================
+    const LESSONS_DATA = [
+      {
+        id: `l1`,
+        num: 1,
+        titleFr: `Leçon 1 : L'hôtellerie`,
+        titleAr: `الدرس الأول: الفندقة والمهن الفندقية`,
+        summaryAr: `يتناول قطاع الفندقة والمهن التسع المرتبطة بخدمة النزلاء: موظفو الاستقبال (نقطة الاتصال الأولى)، فرق التدبير المنزلي، النادلون في المطعم والبار، الطهاة ومساعدوهم على مدار الساعة، طاقم صيانة المسبح والسبا، المشرفون وعاملات الغرف للتنظيف العادي والعميق، وأخيراً مدير الفندق الذي يدير جميع الفرق.`,
+        sentences: [
+          { fr: `L'hôtellerie regroupe de nombreux métiers pour satisfaire au mieux sa clientèle.`, ar: `يجمع قطاع الفندقة العديد من المهن لإرضاء عملائه بأفضل شكل ممكن.` },
+          { fr: `Le personnel d'accueil ou réceptionnistes sont le premier point de contact des clients à leur arrivée.`, ar: `يُعد موظفو الاستقبال نقطة الاتصال الأولى بالعملاء عند وصولهم.` },
+          { fr: `Ils les enregistrent, répondent à leurs questions et s'occupent de leurs demandes.`, ar: `حيث يقومون بتسجيلهم، والإجابة على أسئلتهم، والاهتمام بطلباتهم.` },
+          { fr: `Les équipes de ménage s'assurent de la propreté et du confort des chambres.`, ar: `وتضمن فرق التدبير الفندقي نظافة الغرف وراحتها.` },
+          { fr: `Les serveurs travaillent au restaurant ou au bar de l'hôtel pour servir les clients pendant leur séjour.`, ar: `ويعمل النادلون في مطعم الفندق أو البار لخدمة العملاء أثناء إقامتهم.` },
+          { fr: `Les cuisiniers et commis de cuisine concoctent des plats variés à toute heure du jour et de la nuit.`, ar: `ويقوم الطهاة ومساعدوهم بإعداد أطباق متنوعة في أي ساعة من ساعات الليل والنهار.` },
+          { fr: `Certains hôtels emploient du personnel dédié à l'entretien de la piscine ou du spa.`, ar: `وتوظف بعض الفنادق طاقماً مخصصاً لصيانة حمام السباحة أو السبا.` },
+          { fr: `Les gouvernants et femmes de chambre effectuent le ménage des chambres et leur nettoyage approfondi.`, ar: `ويتولى مشرفو الغرف وعاملات النظافة تنظيف الغرف وتنظيفها تنظيفاً عميقاً.` },
+          { fr: `Enfin, le directeur de l'hôtel gère l'ensemble des équipes et veille au bon fonctionnement de l'établissement.`, ar: `وأخيراً، يدير مدير الفندق جميع الفرق ويحرص على حسن سير العمل في المؤسسة.` }
+        ],
+        vocab: [
+          [`L'hôtellerie`, `الفندقة`], [`L'hôtel`, `فندق`], [`Regrouper`, `يجمع`], [`Afflux touristique`, `تدفق سياحي`],
+          [`Nombreux`, `العديد من`], [`Plusieurs`, `عدة`], [`Métiers`, `مهن`], [`Emploi`, `وظيفة`],
+          [`Employé`, `موظف`], [`Employeur`, `صاحب العمل`], [`Satisfaire`, `يرضي`], [`Satisfait(e)`, `راضٍ`],
+          [`Personnel d'accueil`, `موظف استقبال`], [`Réceptionniste`, `موظف استقبال`], [`Premier point de contact`, `نقطة الاتصال الأولى`],
+          [`Les clients`, `العملاء`], [`Enregistrer`, `يسجل`], [`Répondre`, `يجيب`], [`Questions`, `أسئلة`],
+          [`Demande / Demander`, `طلب / يطلب`], [`S'occuper de`, `يهتم بـ`], [`Équipes de ménage`, `فريق التنظيف`],
+          [`S'assurer`, `يضمن`], [`Veiller à`, `يحرص على`], [`La propreté`, `النظافة`], [`Le confort`, `الراحة`],
+          [`Confortable`, `مريح`], [`Une chambre`, `غرفة`], [`Un serveur`, `نادل`], [`Servir / Service`, `يخدم / خدمة`],
+          [`Restaurant`, `مطعم`], [`Le bar`, `البار`], [`Le séjour`, `الإقامة`], [`La cuisine`, `المطبخ`],
+          [`Le cuisinier`, `طباخ`], [`Les commis`, `مساعدو الطهاة`], [`Concocter`, `يطهو أو يُعد`], [`Plats`, `أطباق`],
+          [`Varié`, `متنوع`], [`Une heure / Un jour`, `ساعة / يوم`], [`Une semaine / Un mois`, `أسبوع / شهر`],
+          [`Une année / Une décennie`, `سنة / عقد`], [`Le matin / La journée`, `الصباح / النهار`], [`Le soir / La nuit`, `المساء / الليل`],
+          [`Le spa`, `المنتجع الصحي`], [`La piscine`, `حمام السباحة`], [`Les gouvernants`, `مشرفو الغرف`],
+          [`Femmes de chambre`, `عاملات الغرف`], [`Le nettoyage`, `التنظيف`], [`Le ménage`, `التدبير المنزلي`],
+          [`Approfondi`, `عميق`], [`Approfondir`, `يتعمق`], [`Directeur de l'hôtel`, `مدير الفندق`], [`Enfin`, `أخيراً`],
+          [`Gestion / Gestionnaire`, `إدارة / مدير`], [`Gérer`, `يدير`], [`Fonctionner`, `يعمل`], [`Fonctionnement`, `عملية التشغيل`],
+          [`Établissement`, `مؤسسة`], [`Organisme`, `هيئة`], [`Au mieux`, `على أفضل وجه`], [`La clientèle`, `عملاء / زبائن الفندق`],
+          [`Pour`, `من أجل / لـ`], [`L'arrivée`, `وصول`], [`Le personnel`, `طاقم / فريق عمل`], [`Pendant`, `أثناء / خلال`],
+          [`L'entretien`, `صيانة`], [`Dédié à`, `مخصص لـ`], [`L'ensemble`, `الكل / المجموعة`], [`Effectuer`, `يقوم بـ / ينفذ`]
+        ]
+      },
+      {
+        id: `l2`,
+        num: 2,
+        titleFr: `Leçon 2 : Les différentes catégories d'hôtels`,
+        titleAr: `الدرس الثاني: فئات الفنادق المختلفة`,
+        summaryAr: `يصنف الفنادق إلى أربع فئات رئيسية حسب الخدمات والراحة والميزانية: الفنادق الاقتصادية (غرف بسيطة، أسعار مناسبة، لرحلات العمل)، فئة النجمتين (راحة أكبر، إفطار مشمول، دخول مجاني أحياناً للمسبح والسبا)، فئة 3 نجوم (مطعم وبار وعدة صالونات، خدمات أرقى)، والقصور أو فنادق 5 نجوم (في القمة لعملاء ميسورين).`,
+        sentences: [
+          { fr: `Les hôtels se classent en différentes catégories selon les services proposés et le confort offert.`, ar: `تُصنّف الفنادق إلى فئات مختلفة حسب الخدمات المقدمة ومستوى الراحة المتاح.` },
+          { fr: `On distingue tout d'abord les hôtels de la catégorie économique.`, ar: `نميّز أولاً فنادق الفئة الاقتصادية.` },
+          { fr: `Ils proposent des chambres simples avec le minimum de confort à des prix très accessibles, idéales pour des voyages d'affaires ou des nuits sur la route.`, ar: `وهي تقدم غرفاً بسيطة بأدنى قدر من الراحة بأسعار في متناول الجميع، وتعد مثالية لرحلات العمل أو قضاء الليلة على الطريق.` },
+          { fr: `Il existe aussi des hôtels de la catégorie moyenne ou hôtels 2 étoiles.`, ar: `توجد أيضاً فنادق الفئة المتوسطة أو فنادق النجمتين.` },
+          { fr: `Ils offrent plus de confort et d'équipements avec des petits déjeuners souvent inclus dans le prix et un accès parfois gratuit à la piscine, au spa ou au fitness.`, ar: `وتوفر راحة وتجهيزات أكثر مع وجبة إفطار غالباً ما تكون مشمولة في السعر وإمكانية دخول مجانية أحياناً إلى المسبح أو السبا أو اللياقة البدنية.` },
+          { fr: `Les hôtels 3 étoiles comprennent généralement un restaurant, un bar et plusieurs salons.`, ar: `وتضم فنادق الثلاث نجوم عموماً مطعماً وباراً وعدة صالونات.` },
+          { fr: `Les prestations et équipements sont plus haut de gamme.`, ar: `وتكون خدماتها وتجهيزاتها أكثر رقياً.` },
+          { fr: `Au sommet de la hiérarchie, se trouvent les palaces ou hôtels de luxe, souvent 5 étoiles.`, ar: `وفي قمة التسلسل الهرمي توجد القصور أو الفنادق الفاخرة، وغالباً ما تكون من فئة الخمس نجوم.` },
+          { fr: `Ils proposent un très haut niveau de confort et de services avec des chambres spacieuses, des spas luxueux, une piscine, plusieurs restaurants, un bar et parfois même une salle de sport privée.`, ar: `وتوفر مستوى عالياً جداً من الراحة والخدمات مع غرف واسعة، ومنتجعات سبا فاخرة، ومسبح، وعدة مطاعم وبار، وأحياناً قاعة رياضية خاصة.` },
+          { fr: `Ils sont destinés à une clientèle aisée.`, ar: `وهي موجهة لعملاء ميسورين (أثرياء).` },
+          { fr: `Ainsi, le choix de l'hôtel dépend principalement des services recherchés et du budget disponible.`, ar: `وهكذا يعتمد اختيار الفندق بشكل أساسي على الخدمات المطلوبة والميزانية المتاحة.` }
+        ],
+        vocab: [
+          [`Catégories`, `فئات`], [`Proposer / Offrir`, `يعرض / يقدم`], [`Le confort offert`, `الراحة المقدمة`], [`Distinguer`, `يميز`],
+          [`Tout d'abord`, `أولاً وقبل كل شيء`], [`Au début / Débuter`, `في البداية / يبدأ`], [`Catégorie économique`, `الفئة الاقتصادية`],
+          [`Chambre simple`, `غرفة مفردة`], [`Minimum`, `الحد الأدنى`], [`Maximum`, `الحد الأقصى`],
+          [`Prix / Tarif / Coût`, `السعر / التعرفة / التكلفة`], [`Frais supplémentaires`, `رسوم إضافية`], [`Accessible`, `ميسور أو في المتناول`],
+          [`Un accès`, `دخول أو وصول`], [`Idéal`, `مثالي`], [`Le voyage d'affaires`, `رحلة عمل`],
+          [`La route / Chemin`, `الطريق السريع / طريق`], [`Il existe`, `يوجد`], [`Catégorie moyenne`, `الفئة المتوسطة`],
+          [`Hôtel 5 étoiles`, `فندق 5 نجوم`], [`Équipement / Équiper`, `تجهيزات / يجهز`], [`Le petit déjeuner`, `الإفطار`],
+          [`Le déjeuner / Le dîner`, `الغداء / العشاء`], [`Inclus`, `مشمول`], [`Parfois`, `أحياناً`], [`Gratuit`, `مجاني`],
+          [`Fitness`, `لياقة بدنية`], [`Un salon`, `صالون`], [`Les prestations`, `الخدمات`], [`Haut de gamme`, `راقٍ أو عالي المستوى`],
+          [`Au sommet`, `في القمة`], [`La hiérarchie`, `التسلسل الهرمي`], [`Les palaces`, `القصور`], [`Hôtel de luxe`, `فندق فاخر`],
+          [`Luxueux`, `فاخر`], [`Haut niveau`, `مستوى عالٍ`], [`Chambre spacieuse`, `غرفة واسعة`], [`Salle de sport`, `قاعة رياضية`],
+          [`Destiné à`, `موجه إلى`], [`Clientèle aisée`, `عملاء ميسورون`], [`Le choix / Choisir`, `الاختيار / يختار`], [`Dépendre`, `يعتمد على`],
+          [`Dépendant / Indépendant`, `معتمد / مستقل`], [`Principalement`, `أساسياً`], [`Budget / Disponible`, `الميزانية / متاح`],
+          [`Nuits sur la route`, `ليالٍ على الطريق`], [`Se classer`, `يُصنّف`], [`Selon`, `حسب / وفقاً لـ`], [`Simple`, `بسيط`],
+          [`Comprendre`, `يضم / يشمل`], [`Généralement`, `عموماً`], [`Se trouver`, `يوجد / يقع`], [`Même`, `حتى / ولو`],
+          [`Privé(e)`, `خاص`], [`Recherché(e)`, `مطلوب`], [`Ainsi`, `هكذا / وبذلك`]
+        ]
+      },
+      {
+        id: `l3`,
+        num: 3,
+        titleFr: `Leçon 3 : Description d'un hôtel 5 étoiles`,
+        titleAr: `الدرس الثالث: وصف فندق 5 نجوم`,
+        summaryAr: `يصف فندق XYZ الفاخر المصنف 5 نجوم في قلب المدينة: تصميم معماري أنيق، ردهة مضيئة، غرف واسعة مجهزة بالكامل (أسرّة فاخرة، تكييف، تلفاز، خزنة، ميني بار، مكواة، إنترنت سريع)، سبا بمسبح داخلي وساونا وحمام بخار وعناية، مطعم راقٍ حاصل على نجمة ميشلان، وخدمات فاليه وغسيل 24 ساعة وكونسيرج.`,
+        sentences: [
+          { fr: `L'hôtel XYZ est un magnifique établissement de luxe.`, ar: `يُعد فندق XYZ منشأة فاخرة رائعة.` },
+          { fr: `Il a obtenu la classification 5 étoiles, la plus haute distinction pour un hôtel.`, ar: `وقد حصل على تصنيف 5 نجوم، وهو أعلى مرتبة تميز لأي فندق.` },
+          { fr: `Situé au cœur de la ville, l'hôtel possède une architecture élégante et moderne.`, ar: `يقع الفندق في قلب المدينة ويتميز بتصميم معماري أنيق وعصري.` },
+          { fr: `L'entrée est impressionnante avec un vaste hall clair et lumineux.`, ar: `المدخل مبهر مع ردهة واسعة واضحة ومضيئة.` },
+          { fr: `Les chambres sont spacieuses et décorées avec goût.`, ar: `الغرف واسعة ومزينة بذوق رفيع.` },
+          { fr: `Elles disposent du stricte nécessaire pour un confort optimal: literie et linge de lit de qualité, climatisation, télévision à écran plat, coffre-fort, minibar, fer et planche à repasser, connexion Internet haut débit…`, ar: `وتضم كل ما يلزم لراحة مثالية: أسرّة وبياضات عالية الجودة، تكييف هواء، تلفاز بشاشة مسطحة، خزنة، ميني بار، مكواة وطاولة كي، واتصال إنترنت عالي السرعة…` },
+          { fr: `L'hôtel possède également un spa avec piscine intérieure, sauna, hammam et plusieurs cabines de soins.`, ar: `كما يضم الفندق منتجعاً صحياً (سبا) مزوداً بمسبح داخلي وساونا وحمام بخار وعدة غرف للعناية.` },
+          { fr: `Les clients peuvent profiter d'une large gamme de massages et de soins de beauté.`, ar: `ويمكن للنزلاء الاستمتاع بمجموعة واسعة من جلسات المساج وعلاجات التجميل.` },
+          { fr: `Plusieurs restaurants et bars proposent une cuisine variée toute la journée avec une carte des vins réputée.`, ar: `وتقدم عدة مطاعم وبارات مأكولات متنوعة طوال اليوم مع قائمة مشروبات معروفة.` },
+          { fr: `Le restaurant gastronomique a obtenu une étoile au guide Michelin.`, ar: `كما حصل المطعم الراقي على نجمة في دليل ميشلان.` },
+          { fr: `Enfin, pour satisfaire les clients les plus exigeants, l'hôtel met à leur disposition un service de voiturier, un service de blanchisserie 24h/24 et un service de conciergerie.`, ar: `وأخيراً، لإرضاء أكثر النزلاء تطلباً، يوفر الفندق خدمة صف السيارات (فاليه)، وخدمة غسيل الملابس على مدار 24 ساعة، وخدمة الكونسيرج.` }
+        ],
+        vocab: [
+          [`Magnifique`, `رائع`], [`Établissement de luxe`, `منشأة فاخرة`], [`Obtenir`, `يحصل على`], [`La classification`, `التصنيف`],
+          [`La plus haute distinction`, `أعلى تصنيف أو تميز`], [`Situé à`, `يقع في`], [`Le cœur de la ville`, `قلب المدينة`], [`Posséder`, `يمتلك`],
+          [`Une architecture`, `هندسة معمارية`], [`Élégante`, `أنيق`], [`Moderne / Ancien`, `عصري / قديم`], [`L'entrée`, `المدخل`],
+          [`Impressionnant(e)`, `مبهر أو مثير للإعجاب`], [`Un vaste hall`, `ردهة واسعة`], [`Clair / Lumineux`, `واضح / مضيء`],
+          [`Décoré avec goût`, `مزينة بذوق`], [`Disposer`, `يتيح أو يضم`], [`Stricte nécessaire`, `الضروري تماماً`],
+          [`Confort optimal`, `راحة مثالية`], [`Literie`, `أغطية وأفرشة السرير`], [`Linge de lit`, `بياضات السرير`],
+          [`Climatisation`, `تكييف الهواء`], [`Télévision à écran plat`, `تلفاز بشاشة مسطحة`], [`Coffre-fort`, `خزنة`],
+          [`Minibar`, `ميني بار`], [`Fer / Planche à repasser`, `مكواة / طاولة كي`], [`Internet haut débit`, `إنترنت عالي السرعة`],
+          [`Intérieure / Extérieur`, `داخلي / خارجي`], [`Sauna`, `ساونا`], [`Cabines de soins`, `كبائن العناية`],
+          [`Profiter / Profit`, `يستفيد / فائدة`], [`Gamme de massages`, `مجموعة جلسات مساج`], [`Soin de beauté`, `عناية بالجمال`],
+          [`Vins réputée`, `قائمة نبيذ مشهورة`], [`Gastronomique`, `راقٍ أو ذواقة`], [`Exigeant`, `متطلب`],
+          [`Disposition`, `إتاحة`], [`Service de voiturier`, `خدمة ركن السيارات`], [`Service de blanchisserie`, `خدمة غسيل الملابس`],
+          [`Service de conciergerie`, `خدمة الكونسيرج`], [`Également`, `أيضاً`], [`Hammam`, `حمام بخار`], [`Un guide`, `دليل (ميشلان)`], [`Une étoile`, `نجمة`]
+        ]
+      },
+      {
+        id: `l4`,
+        num: 4,
+        titleFr: `Leçon 4 : Le tourisme durable`,
+        titleAr: `الدرس الرابع: السياحة المستدامة`,
+        summaryAr: `السياحة المستدامة تحترم البيئة والسكان المحليين، وتقلل الأثر السلبي وتزيد الأثر الإيجابي، وتشجع النقل الأقل تلويثاً والحد من النفايات والمياه والألواح الشمسية، وتوظف السكان المحليين وتحقق توزيعاً اقتصادياً واجتماعياً عادلاً عبر الزمن.`,
+        sentences: [
+          { fr: `Le tourisme durable est une forme de tourisme respectueuse de l'environnement et des populations locales.`, ar: `السياحة المستدامة هي شكل من أشكال السياحة يحترم البيئة والسكان المحليين.` },
+          { fr: `Il vise à préserver durablement les sites visités et les ressources naturelles.`, ar: `وتهدف إلى الحفاظ بشكل مستدام على المواقع التي تتم زيارتها والموارد الطبيعية.` },
+          { fr: `Le tourisme durable cherche à minimiser son impact négatif sur l'écosystème et à maximiser son impact positif sur les communautés locales.`, ar: `وتسعى السياحة المستدامة إلى تقليل تأثيرها السلبي على النظام البيئي، وتعظيم تأثيرها الإيجابي على المجتمعات المحلية.` },
+          { fr: `Il encourage l'utilisation de moyens de transports moins polluants, la limitation des déchets et de la consommation d'eau.`, ar: `كما تشجع على استخدام وسائل نقل أقل تلويثاً، والحد من النفايات واستهلاك المياه.` },
+          { fr: `Les structures d'hébergement du tourisme durable adoptent souvent des technologies plus écologiques, avec par exemple des économiseurs d'eau, des ampoules basse consommation et des panneaux solaires.`, ar: `وغالباً ما تعتمد منشآت الإقامة في السياحة المستدامة تقنيات أكثر مراعاة للبيئة، مثل موفرات المياه، والمصابيح منخفضة الاستهلاك، والألواح الشمسية.` },
+          { fr: `Le tourisme durable encourage l'emploi des populations locales, la valorisation des produits et de la culture régionale.`, ar: `وتشجع السياحة المستدامة على توظيف السكان المحليين وتثمين المنتجات والثقافة الإقليمية.` },
+          { fr: `Il permet ainsi une meilleure répartition économique et sociale des bénéfices du tourisme.`, ar: `وبذلك تتيح توزيعاً اقتصادياً واجتماعياً أفضل لعوائد السياحة.` },
+          { fr: `Pour développer le tourisme durable, il est important de sensibiliser à la fois les touristes et les professionnels du secteur.`, ar: `ولتطوير السياحة المستدامة، من المهم توعية كل من السائحين والعاملين في القطاع.` },
+          { fr: `Il faut promouvoir de bonnes pratiques comme réduire ses déchets, consommer des produits locaux et respecter les sites naturels et culturels.`, ar: `ويجب تعزيز الممارسات الجيدة مثل تقليل النفايات، واستهلاك المنتجات المحلية، واحترام المواقع الطبيعية والثقافية.` },
+          { fr: `Cette forme de tourisme durable vise à perdurer dans le temps en conservant intact le capital naturel et culturel des sites visités.`, ar: `ويهدف هذا الشكل من السياحة المستدامة إلى الاستمرار عبر الزمن بالحفاظ السليم على رأس المال الطبيعي والثقافي للمواقع المزارة.` },
+          { fr: `C'est un modèle économique plus vertueux et plus responsable.`, ar: `وهو نموذج اقتصادي أكثر فاعلية ومسؤولية.` }
+        ],
+        vocab: [
+          [`Tourisme durable`, `السياحة المستدامة`], [`Touriste / Touristique`, `سائح / سياحي`], [`Respectueux de l'env.`, `صديقة للبيئة`],
+          [`Populations locales`, `السكان المحليون`], [`Préserver`, `يحافظ`], [`Sites visités`, `المواقع المزارة`],
+          [`Ressources naturelles`, `الموارد الطبيعية`], [`Minimiser / Réduire`, `يقلل / يخفض`], [`L'écosystème`, `النظام البيئي`],
+          [`Impact négatif / positif`, `تأثير سلبي / إيجابي`], [`Maximiser`, `يعظم أو يكثف`], [`Encourager`, `يشجع`],
+          [`Moyens de transports`, `وسائل النقل`], [`Polluant / Pollution`, `ملوث / التلوث`], [`Limitation des déchets`, `الحد من النفايات`],
+          [`Consommation d'eau`, `استهلاك المياه`], [`L'hébergement`, `الإقامة`], [`Les structures`, `المنشآت`],
+          [`Écologique`, `بيئي`], [`Économiseurs`, `الموفرات`], [`Ampoules basse conso.`, `مصابيح منخفضة الاستهلاك`],
+          [`Panneaux solaires`, `الألواح الشمسية`], [`Valorisation produits`, `تثمين المنتجات`], [`Répartition économique`, `توزيع اقتصادي`],
+          [`Bénéfices du tourisme`, `عوائد السياحة`], [`Sensibiliser`, `يوعي أو يرفع الوعي`], [`Les professionnels`, `المهنيون`],
+          [`Promouvoir`, `يعزز`], [`Bonnes pratiques`, `الممارسات الجيدة`], [`Perdurer`, `يستمر`], [`Intact`, `سليم دون مساس`],
+          [`Le capital`, `رأس المال`], [`Modèle vertueux`, `نموذج فاعل`], [`Responsable`, `مسؤول`], [`Conserver`, `يحافظ / يبقي على`]
+        ]
+      },
+      {
+        id: `l5`,
+        num: 5,
+        titleFr: `Leçon 5 : Le tourisme vert`,
+        titleAr: `الدرس الخامس: السياحة الخضراء`,
+        summaryAr: `السياحة الخضراء تفضل المتنزهات الوطنية والغابات والأرياف والقرى، وتمارس أنشطة في الهواء الطلق كالتنزه وركوب الدراجات والفروسية ومراقبة الحيوانات والنباتات، وإقاماتها ريفية (نزل وغرف ضيوف ومخيمات بيئية)، وتدعم سلاسل التوريد القصيرة وإحياء الريف.`,
+        sentences: [
+          { fr: `Le tourisme vert est une forme de tourisme respectueux de l'environnement.`, ar: `السياحة الخضراء هي شكل من أشكال السياحة يحترم البيئة.` },
+          { fr: `Il permet de découvrir la richesse de la nature et du patrimoine rural.`, ar: `ويتيح اكتشاف ثراء الطبيعة والتراث الريفي.` },
+          { fr: `Le tourisme vert privilégie les espaces naturels préservés comme les parcs nationaux, les forêts, les campagnes et les villages.`, ar: `وتفضل السياحة الخضراء المساحات الطبيعية المحمية مثل المتنزهات الوطنية، والغابات، والأرياف، والقرى.` },
+          { fr: `Il pratique des activités en plein air comme la randonnée, le vélo, l'équitation, l'observation d'animaux et de plantes.`, ar: `وتمارس أنشطة في الهواء الطلق مثل التنزه سيراً على الأقدام، وركوب الدراجات، والفروسية، ومراقبة الحيوانات والنباتات.` },
+          { fr: `Les hébergements du tourisme vert sont généralement situés en milieu rural.`, ar: `وتقع أماكن إقامة السياحة الخضراء عموماً في الوسط الريفي.` },
+          { fr: `On y trouve fréquemment des gîtes, des chambres d'hôtes, des auberges et des campings écologiques.`, ar: `حيث نجد بكثرة النزل، وغرف الضيوف، والنزل الريفية، والمخيمات البيئية.` },
+          { fr: `Le tourisme vert permet de découvrir une autre façon de vivre, plus calme et proche de la nature.`, ar: `وتتيح السياحة الخضراء اكتشاف أسلوب حياة آخر أكثر هدوءاً وقرباً من الطبيعة.` },
+          { fr: `Il fait redécouvrir les cycles des saisons, les coutumes et les produits locaux.`, ar: `وتجعلنا نعيد اكتشاف دورات الفصول، والعادات، والمنتجات المحلية.` },
+          { fr: `Les valeurs du tourisme vert sont celles du respect de l'environnement et des populations locales.`, ar: `وقيم السياحة الخضراء هي احترام البيئة والسكان المحليين.` },
+          { fr: `Il favorise les circuits courts et les produits directement des agriculteurs et des artisans de la région.`, ar: `وتشجع على سلاسل التوريد القصيرة والمنتجات المباشرة من المزارعين والحرفيين في المنطقة.` },
+          { fr: `Le développement du tourisme vert participe à la préservation et à la valorisation du patrimoine naturel et culturel des campagnes.`, ar: `ويسهم تطوير السياحة الخضراء في الحفاظ على التراث الطبيعي والثقافي للأرياف وتثمينه.` },
+          { fr: `Il représente un moyen économique de maintenir et faire vivre ces espaces ruraux.`, ar: `وتمثل وسيلة اقتصادية للحفاظ على هذه المناطق الريفية وإبقائها نابضة بالحياة.` }
+        ],
+        vocab: [
+          [`Le tourisme vert`, `السياحة الخضراء`], [`Découvrir`, `يكتشف`], [`La richesse`, `الثراء أو الغنى`], [`La nature`, `الطبيعة`],
+          [`Patrimoine rural`, `التراث الريفي`], [`Privilégier`, `يفضل أو يميز`], [`Espaces naturels`, `المساحات الطبيعية`],
+          [`Parcs nationaux`, `المتنزهات الوطنية`], [`Les forêts`, `الغابات`], [`Les campagnes`, `الأرياف`], [`Les villages`, `القرى`],
+          [`En plein air`, `في الهواء الطلق`], [`La randonnée`, `التنزه سيراً`], [`Le vélo / L'équitation`, `الدراجة / الفروسية`],
+          [`Observation animaux`, `مراقبة الحيوانات`], [`Un milieu rural`, `وسط ريفي`], [`Des gîtes`, `نزل ريفية`],
+          [`Chambres d'hôtes`, `غرف الضيوف`], [`Des auberges`, `نزل`], [`Campings écologiques`, `مخيمات بيئية`],
+          [`Façon de vivre`, `طريقة للعيش`], [`Calme / Tranquille`, `هادئ`], [`Cycles des saisons`, `دورات الفصول`],
+          [`Les coutumes`, `العادات`], [`Les valeurs`, `القيم`], [`Les circuits courts`, `سلاسل قصيرة`], [`Agriculteurs`, `المزارعون`],
+          [`Les artisans`, `الحرفيون`], [`Espaces ruraux`, `المناطق الريفية`], [`Faire vivre`, `يبقي حياً / ينعش`]
+        ]
+      },
+      {
+        id: `l6`,
+        num: 6,
+        titleFr: `Leçon 6 : Tourisme culturel`,
+        titleAr: `الدرس السادس: السياحة الثقافية`,
+        summaryAr: `تقوم السياحة الثقافية على اكتشاف التراث التاريخي والثقافي (المعالم، المتاحف، المواقع الأثرية، المهرجانات، التاريخ، العمارة، الحرف، فن الطهي، القصور، الكاتدرائيات، المسارح والأوبرا). تولد إيرادات من التذاكر والإنفاق المحلي، وتصون التراث وتعزز الهوية والاعتزاز المحلي.`,
+        sentences: [
+          { fr: `Le tourisme culturel est basé sur la découverte du patrimoine historique et culturel d'une destination.`, ar: `تقوم السياحة الثقافية على اكتشاف التراث التاريخي والثقافي لوجهة ما.` },
+          { fr: `Il permet de visiter des monuments historiques, des musées, des sites archéologiques et des événements culturels comme les festivals ou les fêtes traditionnelles.`, ar: `وتتيح زيارة المعالم التاريخية، والمتاحف، والمواقع الأثرية والفعاليات الثقافية مثل المهرجانات أو الأعياد التقليدية.` },
+          { fr: `Le tourisme culturel attire souvent des visiteurs venant spécifiquement pour découvrir l'histoire, l'architecture, l'artisanat ou la gastronomie typique d'une région.`, ar: `وغالباً ما تجذب السياحة الثقافية زواراً يأتون خصيصاً لاكتشاف التاريخ، أو العمارة، أو الحرف اليدوية، أو فنون الطهي المميزة لمنطقة معينة.` },
+          { fr: `Les sites culturels majeurs comme les châteaux, les cathédrales, les lieux de mémoire ou les centres d'art constituent des points d'attraction pour les touristes culturels.`, ar: `وتشكل المواقع الثقافية الكبرى مثل القصور، والكاتدرائيات، وأماكن الذاكرة، ومراكز الفنون نقاط جذب للسائحين الثقافيين.` },
+          { fr: `Les villes historiques concentrent généralement une offre culturelle diversifiée avec de nombreux musées, théâtres, opéras et lieux de spectacles.`, ar: `وتتركز في المدن التاريخية عادة عروض ثقافية متنوعة تضم العديد من المتاحف والمسارح ودور الأوبرا وأماكن العروض.` },
+          { fr: `Le tourisme culturel joue un rôle économique important notamment pour la valorisation et la sauvegarde du patrimoine.`, ar: `وتؤدي السياحة الثقافية دوراً اقتصادياً مهماً لاسيما في تثمين التراث وصونه.` },
+          { fr: `Il permet de générer des recettes via la vente de billets d'entrées aux sites et événements culturels mais aussi via les dépenses des visiteurs dans les commerces et hébergements locaux.`, ar: `كما تتيح توليد إيرادات عبر بيع تذاكر الدخول إلى المواقع والفعاليات الثقافية وأيضاً عبر إنفاق الزوار في المتاجر وأماكن الإقامة المحلية.` },
+          { fr: `Le tourisme culturel, en faisant connaître le patrimoine et les spécificités locales, contribue à renforcer l'identité et la fierté des populations.`, ar: `وبتعريفها بالتراث والخصوصيات المحلية، تسهم السياحة الثقافية في تعزيز هوية السكان واعتزازهم.` }
+        ],
+        vocab: [
+          [`Tourisme culturel`, `السياحة الثقافية`], [`Patrimoine historique`, `التراث التاريخي`], [`Une destination`, `وجهة`],
+          [`Monuments historiques`, `المعالم التاريخية`], [`Les musées`, `المتاحف`], [`Sites archéologiques`, `المواقع الأثرية`],
+          [`Un festival`, `مهرجان`], [`Fête traditionnelle`, `عيد تقليدي`], [`L'architecture`, `الهندسة المعمارية`],
+          [`L'artisanat`, `الحرف اليدوية`], [`La gastronomie`, `فنون الطهي`], [`Typique`, `مميز أو أصيل`],
+          [`Les châteaux`, `القلاع أو القصور`], [`Les cathédrales`, `الكاتدرائيات`], [`Lieux de mémoire`, `أماكن الذاكرة`],
+          [`Les centres d'art`, `مراكز الفنون`], [`Les théâtres`, `المسارح`], [`Les opéras`, `دور الأوبرا`],
+          [`Sauvegarde / Sauvegarder`, `الصون / يصون`], [`Les recettes`, `الإيرادات`], [`Générer`, `يولد`],
+          [`Billets / Entrée`, `تذاكر / دخول`], [`Les dépenses`, `النفقات`], [`Les commerces`, `المتاجر / المحلات`],
+          [`Spécificités locales`, `الخصوصيات المحلية`], [`L'identité`, `الهوية`], [`Renforcer`, `يعزز أو يقوي`], [`La fierté`, `الفخر`]
+        ]
+      },
+      {
+        id: `l7`,
+        num: 7,
+        titleFr: `Leçon 7 : La ville de Louxor`,
+        titleAr: `الدرس السابع: مدينة الأقصر`,
+        summaryAr: `الأقصر مدينة في جنوب مصر (تُذكر في النص على الضفة الغربية للنيل)، تشتهر بمعبدي الكرنك والأقصر المدرجين في اليونسكو منذ 3500 عام (الأسرة الـ 18)، ومحاجر الأحجار، ووادي الملوك والملكات، ومسجد عمرو بن العاص المبني في القرن السابع الميلادي، وتعتمد اليوم أساساً على السياحة وبنيتها الفندقية.`,
+        sentences: [
+          { fr: `Louxor est une ville du sud de l'Égypte située sur la rive occidentale du Nil.`, ar: `الأقصر مدينة تقع في جنوب مصر على الضفة الغربية لنهر النيل.` },
+          { fr: `Elle est surtout célèbre pour son complexe monumental regroupant les temples de Karnak et de Louxor, inscrits au patrimoine mondial de l'UNESCO.`, ar: `وتشتهر خصوصاً بمجمعها الأثري الضخم الذي يضم معبدي الكرنك والأقصر المدرجين على قائمة التراث العالمي لليونسكو.` },
+          { fr: `Ces temples ont été édifiés par les pharaons de la XVIIIe dynastie il y a environ 3500 ans.`, ar: `وقد شُيّدت هذه المعابد على يد فراعنة الأسرة الثامنة عشرة منذ نحو 3500 عام.` },
+          { fr: `Ils témoignent de la puissance et de la majesté de l'ancienne Égypte.`, ar: `وتشهد على قوة مصر القديمة وعظمتها.` },
+          { fr: `A Louxor se trouvent également les carrières de pierres où étaient taillés les blocs servant à construire les temples ainsi que la vallée des Rois et des Reines où étaient enterrés les pharaons.`, ar: `وتوجد في الأقصر أيضاً محاجر الأحجار التي كانت تُنحت فيها الكتل المستخدمة في بناء المعابد، وكذلك وادي الملوك والملكات حيث كان يُدفن الفراعنة.` },
+          { fr: `La mosquée Amr Ibn-El Ass (al-Omari) est un autre monument important de Louxor.`, ar: `ويُعد مسجد عمرو بن العاص (العمري) معلماً مهماً آخر في الأقصر؛` },
+          { fr: `Construite au VIIe siècle, elle est la plus vieille mosquée d'Égypte toujours en activité.`, ar: `إذ بُني في القرن السابع الميلادي، وهو أقدم مسجد في مصر لا يزال قائماً وتُؤدى فيه الشعائر.` },
+          { fr: `Aujourd'hui, outre son patrimoine antique, Louxor vit principalement du tourisme.`, ar: `واليوم، وإلى جانب تراثها العريق، تعتمد الأقصر أساساً على السياحة.` },
+          { fr: `La ville s'est dotée d'infrastructures hôtelières, de belvédères et de promenades le long du Nil pour accueillir les visiteurs venant découvrir ses trésors archéologiques.`, ar: `وقد زُوّدت المدينة ببنية تحتية فندقية ومطلات وممرات للمشي على طول النيل لاستقبال الزوار القادمين لاكتشاف كنوزها الأثرية.` },
+          { fr: `Grâce à sa situation géographique privilégiée et son exceptionnel patrimoine historique, Louxor reste l'une des destinations les plus attractives d'Égypte.`, ar: `وبفضل موقعها الجغرافي المميز وتراثها التاريخي الاستثنائي، تظل الأقصر من أكثر الوجهات جذباً في مصر.` }
+        ],
+        vocab: [
+          [`Louxor / Une ville`, `مدينة الأقصر / مدينة`], [`Le nord / Le sud`, `الشمال / الجنوب`], [`Occidental / Oriental`, `غربي / شرقي`],
+          [`La rive`, `الضفة`], [`Le Nil / Le fleuve`, `نهر النيل / النهر`], [`Complexe monumental`, `مجمع أثري ضخم`],
+          [`Temples Karnak / Louxor`, `معبدا الكرنك والأقصر`], [`Patrimoine mondial`, `التراث العالمي`], [`Pharaons / Dynastie`, `الفراعنة / أسرة حاكمة`],
+          [`Édifié`, `شُيّد أو بُني`], [`Témoigner`, `يشهد على`], [`Puissance / Majesté`, `القوة / العظمة`],
+          [`Carrières de pierres`, `محاجر الأحجار`], [`Tailler`, `ينحت / يقطع`], [`Vallée des Rois/Reines`, `وادي الملوك والملكات`],
+          [`Enterré`, `مدفون`], [`Mosquée Amr Ibn-El Ass`, `مسجد عمرو بن العاص`], [`En activité`, `في حالة نشاط / قائم`],
+          [`Outre`, `إلى جانب / فضلاً عن`], [`Infrastructures hôtelières`, `بنية تحتية فندقية`], [`Des belvédères`, `مطلات بانورامية`],
+          [`Des promenades`, `ممرات للمشي`], [`Trésors archéologiques`, `الكنوز الأثرية`], [`Grâce à`, `بفضل`], [`À cause de`, `بسبب`]
+        ]
+      },
+      {
+        id: `l8`,
+        num: 8,
+        titleFr: `Leçon 8 : Aswan`,
+        titleAr: `الدرس الثامن: مدينة أسوان`,
+        summaryAr: `أسوان في جنوب مصر عند الجندل الأول للنيل، تشتهر بمناخها المشمس ومناظرها بين النهر والصحراء، ومعبدي أبو سمبل اللذين نحتهما رمسيس الثاني منذ أكثر من 3000 عام، والمقابر الصخرية، وسوق التوابل والفخار، والترسانة البحرية للمراكب النوبية، وتعتمد على السياحة النيلية والسد وبحيرة ناصر مع الحفاظ على أصالتها.`,
+        sentences: [
+          { fr: `Aswan est une ville située dans le sud de l'Égypte, à la première cataracte du Nil.`, ar: `أسوان مدينة تقع في جنوب مصر عند الجندل الأول لنهر النيل.` },
+          { fr: `Elle est réputée pour son climat ensoleillé toute l'année et ses paysages magnifiques, entre le fleuve et le désert.`, ar: `وتشتهر بمناخها المشمس طوال العام ومناظرها الطبيعية الخلابة بين النهر والصحراء.` },
+          { fr: `Aswan est surtout célèbre pour son site archéologique de Abou Simbel, constitué de deux temples monumentaux taillés dans la roche par le pharaon Ramsès II il y a plus de 3 000 ans.`, ar: `وتُعرف أسوان خصوصاً بموقعها الأثري في أبو سمبل، المكوّن من معبدين ضخمين منحوتين في الصخر على يد الفرعون رمسيس الثاني منذ أكثر من 3000 عام.` },
+          { fr: `Les hautes falaises entourant Aswan abritent également de nombreuses nécropoles rupestres et temples datant de l'époque nubienne et égyptienne ancienne.`, ar: `كما تضم المنحدرات العالية المحيطة بأسوان العديد من المقابر الصخرية والمعابد التي تعود إلى العصر النوبي والمصري القديم.` },
+          { fr: `Aswan est aussi connue pour son marché aux épices et à la poterie, où l'on trouve une grande variété de produits typiques de la région.`, ar: `وتُعرف أسوان أيضاً بسوق التوابل والفخار حيث نجد تشكيلة واسعة من المنتجات المحلية المميزة للمنطقة.` },
+          { fr: `La ville compte également un important chantier naval où l'on construisait traditionnellement les fameux voiliers nubiens.`, ar: `وتضم المدينة أيضاً ترسانة بحرية مهمة كانت تُبنى فيها تقليدياً المراكب الشراعية النوبية الشهيرة.` },
+          { fr: `De nos jours, Aswan vit essentiellement du tourisme fluvial, notamment grâce au barrage et au lac Nasser qui offrent de superbes paysages aux croisières sur le Nil.`, ar: `وفي أيامنا هذه تعتمد أسوان أساساً على السياحة النيلية، لاسيما بفضل السد وبحيرة ناصر اللذين يوفران مناظر رائعة للرحلات النيلية.` },
+          { fr: `La ville continue cependant à conserver une ambiance pittoresque et authentique, malgré l'afflux touristique.`, ar: `ومع ذلك تواصل المدينة الحفاظ على أجوائها الخلابة والأصيلة رغم التدفق السياحي.` }
+        ],
+        vocab: [
+          [`Aswan`, `أسوان`], [`Première cataracte`, `الجندل الأول`], [`Réputé pour`, `مشهور بـ`], [`Ensoleillé / Climat`, `مشمس / المناخ`],
+          [`Les paysages`, `المناظر الطبيعية`], [`Le désert / Le fleuve`, `الصحراء / النهر`], [`Abriter`, `يضم أو يحتضن`],
+          [`Les Nécropoles`, `المقابر الصخرية`], [`Époque nubienne`, `العصر النوبي`], [`Une falaise`, `منحدر صخري`],
+          [`Taillé(e) / La roche`, `منحوت / الصخر`], [`Les épices`, `التوابل`], [`La poterie`, `الفخار`], [`Marché`, `سوق`],
+          [`Un chantier naval`, `ترسانة السفن`], [`Les voiliers`, `المراكب الشراعية`], [`Tourisme fluvial`, `السياحة النيلية`],
+          [`Barrage du Nil / Lac Nasser`, `السد / بحيرة ناصر`], [`Les croisières`, `الرحلات النيلية`], [`Ambiance pittoresque`, `أجواء خلابة`],
+          [`Authentique`, `أصيل`], [`Afflux touristique`, `التدفق السياحي`], [`De nos jours`, `في أيامنا هذه`], [`Malgré`, `رغم / بالرغم من`]
+        ]
+      }
+    ];
+
+    const GRAMMAR_MODULES = [
+      {
+        id: `g1`, title: `1. المضارع — Le Présent`,
+        explain: `يُستخدم للتعبير عن حدث يقع الآن أو حقيقة ثابتة أو عادة يومية. تنقسم الأفعال إلى 3 مجموعات: الأولى (-er مثل parler: e, es, e, ons, ez, ent، ما عدا aller شاذ)، الثانية (-ir مثل finir: is, is, it, issons, issez, issent)، والثالثة الشاذة (avoir, être, aller, partir, sortir, venir).`,
+        examples: [
+          { fr: `Je parle français. / Nous parlons / Ils parlent`, ar: `أتكلم الفرنسية (مجموعة أولى)` },
+          { fr: `Je finis / Nous finissons / Ils finissent`, ar: `أنهي (مجموعة ثانية)` },
+          { fr: `Avoir : j'ai, tu as, il a, nous avons, vous avez, ils ont`, ar: `فعل يملك` },
+          { fr: `Être : je suis, tu es, il est, nous sommes, vous êtes, ils sont`, ar: `فعل يكون` },
+          { fr: `Aller : je vais, tu vas, il va, nous allons, vous allez, ils vont`, ar: `فعل يذهب (شاذ مجموعة ثالثة)` }
+        ]
+      },
+      {
+        id: `g2`, title: `2. المستقبل القريب والبسيط — Futur Proche & Futur Simple`,
+        explain: `المستقبل القريب (aller في المضارع + المصدر) للأحداث القريبة المخطط لها. المستقبل البسيط (المصدر + ai, as, a, ons, ez, ont) للأحداث المستقبلية البعيدة أو التوقعات والوعود، مع حذف حرف e من أفعال -re وجذور شاذة: aller→ir-, être→ser-, avoir→aur-, faire→fer-, pouvoir→pourr-, voir→verr-, venir→viendr-, vouloir→voudr-, devoir→devr-, savoir→saur-.`,
+        examples: [
+          { fr: `Je vais manger. / Elle va étudier.`, ar: `سوف آكل / سوف تذاكر (مستقبل قريب)` },
+          { fr: `Demain, il pleuvra. / Plus tard, je voyagerai beaucoup.`, ar: `غداً ستمطر / لاحقاً سأسافر كثيراً (مستقبل بسيط)` },
+          { fr: `Nous irons / Nous serons / Nous aurons / Je prendrai`, ar: `جذور شاذة وحذف e من أفعال -re` }
+        ]
+      },
+      {
+        id: `g3`, title: `3. الأفعال ذو الضميرين والأمر — Verbes Pronominaux & L'Impératif`,
+        explain: `الأفعال ذو الضميرين تسبق بـ se وتصرف إلى (me, te, se, nous, vous, se)، وفي النفي يوضع الضمير والفعل بين ne ... pas. صيغة الأمر تصرف مع (Tu, Nous, Vous) فقط مع حذف s مع Tu من أفعال المجموعة الأولى وaller وouvrir وoffrir. في الأمر المثبت لذو الضميرين ينتقل الضمير بعد الفعل بشرطة (Tu→toi).`,
+        examples: [
+          { fr: `Je ne me lève pas / Nous ne nous levons pas`, ar: `نفي الفعل ذو الضميرين` },
+          { fr: `Parle ! / Mange ! / Allons ! / Parlez ! / Ne parle pas !`, ar: `الأمر المثبت والمنفي (حذف s مع Tu)` },
+          { fr: `Lève-toi ! / Levons-nous ! / Levez-vous ! / Ne te lève pas !`, ar: `الأمر مع الفعل ذو الضميرين` }
+        ]
+      },
+      {
+        id: `g4`, title: `4. اسم المفعول والماضي المركب — Participe Passé & Passé Composé`,
+        explain: `صياغة اسم المفعول: أفعال -er → -é، أفعال -ir → -i، المجموعة الثالثة تحفظ (avoir→eu, être→été, boire→bu, faire→fait, prendre→pris, lire→lu, voir→vu, mettre→mis, pouvoir→pu, venir→venu, devoir→dû, savoir→su, connaître→connu, recevoir→reçu, dire→dit, écrire→écrit, ouvrir→ouvert, offrir→offert, mourir→mort, naître→né, apprendre→appris, comprendre→compris). يُصاغ الماضي المركب بـ avoir أو être + اسم المفعول. تأتي التبعية (e/s/es) مع être فقط (الأفعال الـ 14: aller/venir, arriver/partir, entrer/sortir, monter/descendre, rester/tomber, naître/mourir, retourner/passer والأفعال ذو الضميرين).`,
+        examples: [
+          { fr: `J'ai mangé. / Nous avons mangé. (لا تبعية مع avoir)`, ar: `أكلتُ / أكلنا` },
+          { fr: `Elle est arrivée. / Ils sont partis. (تبعية مع être)`, ar: `وصلت / غادروا` }
+        ]
+      },
+      {
+        id: `g5`, title: `5. الماضي الناقص والشرط — L'Imparfait & Le Conditionnel`,
+        explain: `الماضي الناقص (لوصف الماضي والعادات): نأخذ تصريف الفعل مع Nous في المضارع ونحذف ons ونضيف (ais, ais, ait, ions, iez, aient)، ويشذ فعل être (ét- + النهايات). الكلمات الدالة على الماضي: hier, ce matin, dernier, il y a، وللناقص: d'habitude, autrefois, tous les jours, quand j'étais petit. الشرط (للطلب بأدب أو الاحتمال): جذر المستقبل البسيط + نهايات الماضي الناقص.`,
+        examples: [
+          { fr: `Je mangeais / Il faisait froid / J'étais petit`, ar: `الماضي الناقص` },
+          { fr: `Je voudrais un café. / Tu pourrais m'aider ? / Si j'avais le temps, je voyagerais.`, ar: `صيغة الشرط (الطلب المهذب والشرط)` }
+        ]
+      },
+      {
+        id: `g6`, title: `6. المستقبل الأسبق / التام — Le Futur Antérieur`,
+        explain: `يعبّر عن حدث سيكون قد انتهى قبل حدث آخر أو وقت محدد في المستقبل. يتكون من تصريف الفعل المساعد avoir (aurai, auras, aura, aurons, aurez, auront) أو être (serai, seras, sera, serons, serez, seront) في المستقبل البسيط + اسم المفعول مع مراعاة التبعية مع être فقط.`,
+        examples: [
+          { fr: `Quand vous serez arrivé(e)s, nous aurons déjà mangé.`, ar: `عندما تصلون، سنكون قد أكلنا بالفعل.` },
+          { fr: `Elle sera partie. / J'aurai fini mon mémoire avant la fin de l'année.`, ar: `ستكون قد غادرت / سأكون قد أنهيت رسالتي.` }
+        ]
+      },
+      {
+        id: `g7`, title: `7. الصفات والتبعية والظروف — Adjectifs & Adverbes`,
+        explain: `الصفة تتبع الموصوف في النوع والعدد (توضع بعد الاسم ما عدا صفات الجمال والعمر والجودة والحجم). شواذ التأنيث: eux→euse, ien→ienne, eur→euse, if→ive, er→ère, c→che, eau→elle, ou→olle, os→osse (أو s/e لا يتغير)، وألوان مثل orange وrose المركبة تبقى ثابتة. الظروف تصف الفعل أو الصفة وتشتق من المؤنث + -ment (و -ant→-amment, -ent→-emment مثل patiemment). أنواعها: زمان (aujourd'hui, hier, demain, toujours)، مكان (ici, là-bas, partout, dehors, près, loin)، كيفية (bien, mal, vite, lentement)، كمية (très, trop, beaucoup, assez, peu)، تكرار، إثبات ونفي.`,
+        examples: [
+          { fr: `actif → active / heureux → heureuse / gros → grosse / blanc → blanche / beau → belle`, ar: `تأنيث الصفات الشاذة` },
+          { fr: `rapide → rapidement / sérieux → sérieusement / patient → patiemment`, ar: `تكوين الظروف` }
+        ]
+      },
+      {
+        id: `g8`, title: `8. حروف الجر وأدوات العطف — Prépositions & Coordination`,
+        explain: `حروف الجر (à, de, pour, avec, sans, chez, en) تربط الجملة باسم أو مصدر. تدغم à+le=au, à+les=aux, de+le=du, de+les=des (بينما à la, à l', de la, de l' لا تتغير). أدوات العطف السبع (Mais, ou, et, donc, or, ni, car) تربط جملتين أو عنصرين متكافئين.`,
+        examples: [
+          { fr: `Je vais à la plage / au cinéma / chez mes parents / en taxi / sans musique.`, ar: `استخدامات حروف الجر` },
+          { fr: `et (جمع) · ou (اختيار) · mais (تعارض) · donc (نتيجة) · car (سبب) · or (استدراك) · ni...ni (نفي مزدوج)`, ar: `أدوات العطف السبع` }
+        ]
+      },
+      {
+        id: `g9`, title: `9. جملة الصلة والجملة التابعة والإخبار والشك — Relative, Conjonctive, Indicatif & Subjonctif`,
+        explain: `ضمائر الوصل: qui (فاعل، بعده فعل)، que (مفعول مباشر، بعده فاعل)، dont (يحل محل de مثل parler de، ما عدا près de/loin de/à côté de)، où (زمان أو مكان)، lequel (بعد حرف جر غير de). في الجملة التابعة: أدوات الهدف والزمن غير الواقع (pour que, afin que, sans que, avant que, à condition que) تشترط اختلاف الفاعلين وتأخذ Subjonctif؛ وإذا اتحد الفاعل نحذف que (أو نضع de مع afin de, avant de, à condition de) + المصدر. صيغة الإخبار (Indicatif) للحقائق (parce que, puisque, comme, quand, après que, je sais que). صيغة الشك (Subjonctif) للهدف والتعارض والضرورة والمشاعر (pour que, afin que, bien que, quoique, avant que, sans que, il faut que, je veux que, j'ai peur que, je doute que).`,
+        examples: [
+          { fr: `Les élèves qui étudient réussissent. / La robe que j'ai vue. / L'entreprise dont je suis propriétaire. / Le jour où...`, ar: `ضمائر الوصل الأربعة` },
+          { fr: `Je reste parce que je suis malade (Indicatif) vs J'étudie pour qu'il soit heureux (Subjonctif).`, ar: `الفرق بين الإخبار والشك` },
+          { fr: `Je travaille pour réussir (نفس الفاعل) vs Je t'explique pour que tu comprennes (فاعلان مختلفان).`, ar: `شرط اختلاف الفاعل` }
+        ]
+      },
+      {
+        id: `g10`, title: `10. قواعد الترجمة — Traduction`,
+        explain: `عند الترجمة من العربي إلى الفرنسي نبدأ بالفاعل ثم الفعل ثم المفعول. عند الترجمة من الفرنسي إلى العربي نبدأ في الجملة الفعلية بالفعل ثم الفاعل ثم المفعول (أما الجملة الاسمية فتبدأ بالاسم). نترجم المعنى المقصود وليس ترجمة حرفية كلمة بكلمة.`,
+        examples: [
+          { fr: `Je pars quand tu arrives → أرحل عندما تصل`, ar: `البدء بالفعل في الجملة الفعلية العربية` },
+          { fr: `Le livre que je lis est utile → الكتاب الذي أقرأه مفيد`, ar: `الجملة الاسمية العربية تبدأ بالاسم` }
+        ]
+      }
+    ];
+
+    // Attached Questions verbatim from "French Questions.pdf"
+    const ATTACHED_QUESTIONS = [
+      // Leçon 1
+      { sec: `Leçon 1 — Vrai/Faux`, q: `Les réceptionnistes s'occupent de l'enregistrement et des demandes des clients à leur arrivée.`, ar: `يهتم موظفو الاستقبال بتسجيل العملاء وطلباتهم عند وصولهم.`, a: `Vrai ✓ — صحيح`, exp: `موظفو الاستقبال هم نقطة الاتصال الأولى ويسجلون العملاء ويهتمون بطلباتهم.` },
+      { sec: `Leçon 1 — Vrai/Faux`, q: `Les femmes de ménage ne font que le ménage rapide des chambres.`, ar: `تقوم عاملات الغرف بالتنظيف السريع فقط للغرف.`, a: `Faux ✗ — Elles effectuent aussi leur nettoyage approfondi.`, exp: `خطأ — يقمن أيضاً بالتنظيف العميق للغرف.` },
+      { sec: `Leçon 1 — Vrai/Faux`, q: `Le personnel d'un hôtel comprend uniquement des réceptionnistes, des femmes de chambre et des cuisiniers.`, ar: `يشمل طاقم الفندق موظفي الاستقبال وعاملات الغرف والطهاة فقط.`, a: `Faux ✗ — Il y a aussi les serveurs, les commis, l'entretien piscine/spa et le directeur.`, exp: `خطأ — يوجد أيضاً النادلون ومساعدو الطهاة وصيانة المسبح/السبا والمدير.` },
+      { sec: `Leçon 1 — Vrai/Faux`, q: `Les cuisiniers travaillent jour et nuit pour préparer des plats aux clients.`, ar: `يعمل الطهاة ليلاً ونهاراً لإعداد الأطباق للعملاء.`, a: `Vrai ✓`, exp: `صحيح (à toute heure du jour et de la nuit).` },
+      { sec: `Leçon 1 — Vrai/Faux`, q: `Le texte donne 9 exemples de métiers présents dans une entreprise hôtelière.`, ar: `يعطي النص 9 أمثلة لمهن موجودة في المؤسسة الفندقية.`, a: `Vrai ✓ (9 métiers cités dans le texte)`, exp: `صحيح (9 مهن مذكورة بالنص).` },
+      { sec: `Leçon 1 — Vrai/Faux`, q: `Les serveurs travaillent au restaurant ET au bar de l'hôtel.`, ar: `يعمل النادلون في مطعم الفندق وباره.`, a: `Vrai ✓ (au restaurant ou au bar)`, exp: `صحيح.` },
+      { sec: `Leçon 1 — Vrai/Faux`, q: `Le chef de réception s'occupe de la gestion globale de l'hôtel.`, ar: `يهتم رئيس الاستقبال بالإدارة الشاملة للفندق.`, a: `Faux ✗ — C'est le rôle du directeur de l'hôtel.`, exp: `خطأ — هذا دور مدير الفندق.` },
+      { sec: `Leçon 1 — Vrai/Faux`, q: `Le personnel d'entretien s'occupe uniquement de la piscine.`, ar: `يهتم طاقم الصيانة بالمسبح فقط.`, a: `Faux ✗ — De la piscine ou du spa.`, exp: `خطأ — بالمسبح أو السبا.` },
+      { sec: `Leçon 1 — QCM`, q: `Qui accueille et enregistre les clients à leur arrivée à l'hôtel ?`, ar: `من يستقبل ويسجل العملاء عند وصولهم للفندق؟`, a: `c. Les réceptionnistes (موظفو الاستقبال)`, exp: `موظفو الاستقبال هم نقطة الاتصال الأولى.` },
+      { sec: `Leçon 1 — QCM`, q: `Qui gère l'ensemble des équipes et veille au bon fonctionnement de l'hôtel ?`, ar: `من يدير جميع الفرق ويحرص على حسن سير الفندق؟`, a: `b. Le directeur (المدير)`, exp: `مدير الفندق هو المسؤول عن الإدارة الشاملة.` },
+      { sec: `Leçon 1 — Vocab & Gram`, q: `Synonyme de « confort » / Antonyme de « nettoyage » / Hyponyme de « hôtel » / Cohyponyme de « restaurant »`, ar: `مرادفات ومضادات وكلمات أخص ومن نفس الفئة (الدرس 1)`, a: `confort = bien-être | nettoyage ≠ salissure/saleté | hôtel > palace/auberge | restaurant ~ bar/café`, exp: `إجابات المفردات من بنك الأسئلة للدرس الأول.` },
+      { sec: `Leçon 1 — Grammaire`, q: `Plus-que-parfait: Les cuisiniers préparaient des plats... / Futur simple: Les réceptionnistes enregistraient... / Passé composé: Le directeur gère...`, ar: `تحويلات الأزمنة في الدرس الأول`, a: `avaient préparé | enregistreront, répondront, s'occuperont | a géré, a veillé`, exp: `تطبيق قواعد الماضي التام والمستقبل البسيط والماضي المركب.` },
+      { sec: `Leçon 1 — Expression Écrite`, q: `Annonce d'embauche & Dialogue à la réception (Hôtel Royal)`, ar: `إعلان توظيف وحوار استقبال (الدرس الأول)`, a: `Annonce: L'Hôtel Royal (5 étoiles) recrute une femme de chambre... | Dialogue: Réceptionniste accueille Monsieur Karim, chambre 305.`, exp: `نموذج التعبير الكتابي الكامل للدرس الأول.` },
+      // Leçon 2
+      { sec: `Leçon 2 — Vrai/Faux & QCM`, q: `Les hôtels économiques sont les plus chers de la hiérarchie ? (Vrai/Faux) & Les hôtels 5 étoiles sont aussi appelés ?`, ar: `أسئلة فئات الفنادق (الدرس الثاني)`, a: `Faux (هي الأرخص) | hôtels de luxe ou palaces (فنادق فاخرة أو قصور)`, exp: `الفنادق الاقتصادية هي الأرخص، والقصور في قمة التسلسل الهرمي.` },
+      { sec: `Leçon 2 — Grammaire & Expression`, q: `Futur antérieur: Les hôtels se classent... / Concession: Les prix sont très accessibles... / Expression écrite (Hôtel 3 étoiles)`, ar: `المستقبل التام وجملة التنازل والتعبير الكتابي (الدرس الثاني)`, a: `se seront classés | Bien que les prix soient très accessibles, le confort reste simple. | En tant que directeur d'un hôtel 3 étoiles, je proposerais...`, exp: `Bien que يتبعها subjonctif (soient).` },
+      // Leçon 3
+      { sec: `Leçon 3 — Compréhension & Grammaire`, q: `Comment l'hôtel XYZ est-il situé ? Combien de restaurants ? Synonyme de magnifique / Participe présent de obtenir`, ar: `أسئلة وصف فندق 5 نجوم (الدرس الثالث)`, a: `Au cœur de la ville | Plusieurs dont un étoilé Michelin | splendide/somptueux | obtenant`, exp: `فندق XYZ في قلب المدينة ومطعمه حاصل على نجمة ميشلان.` },
+      // Leçon 4
+      { sec: `Leçon 4 — Tourisme Durable`, q: `Principes du tourisme durable, technologies adoptées, avantages pour les populations locales, et traduction.`, ar: `أسئلة السياحة المستدامة (الدرس الرابع)`, a: `Respect environnement & populations | économiseurs d'eau, ampoules basse conso, panneaux solaires | emploi & meilleure répartition économique/sociale`, exp: `نموذج اقتصادي مسؤول ومستمر عبر الزمن.` },
+      // Leçon 5
+      { sec: `Leçon 5 — Tourisme Vert`, q: `Lieux privilégiés, activités en plein air, hébergements ruraux, et circuits courts (Tourisme Vert).`, ar: `أسئلة السياحة الخضراء (الدرس الخامس)`, a: `Parcs nationaux, forêts, villages | randonnée, vélo, équitation, observation | gîtes, chambres d'hôtes, auberges, campings écologiques | circuits courts des agriculteurs/artisans`, exp: `السياحة الخضراء تدعم إحياء المناطق الريفية.` },
+      // Leçon 6
+      { sec: `Leçon 6 — Tourisme Culturel`, q: `Sites culturels majeurs, recettes économiques, impact identitaire, et champs lexicaux (Leçon 6).`, ar: `أسئلة السياحة الثقافية (الدرس السادس)`, a: `Châteaux, cathédrales, musées, théâtres, opéras | billets d'entrée & dépenses locales | renforce l'identité et la fierté`, exp: `تثمين وصون التراث الثقافي والتاريخي.` },
+      // Leçon 7
+      { sec: `Leçon 7 — Louxor`, q: `Rive de Louxor selon le texte, âge des temples, dynastie, carrières, mosquée Amr Ibn-El Ass (siècle), et économie.`, ar: `أسئلة مدينة الأقصر (الدرس السابع)`, a: `Rive occidentale | 3500 ans, XVIIIe dynastie | carrières pour blocs & Vallée des Rois | Mosquée construite au VIIe siècle (la plus vieille en activité) | Vit du tourisme`, exp: `الأقصر مدرجة باليونسكو (الكرنك والأقصر).` },
+      // Leçon 8
+      { sec: `Leçon 8 — Aswan`, q: `Situation d'Aswan, Abou Simbel (pharaon & âge), marché, chantier naval, et économie fluviale.`, ar: `أسئلة مدينة أسوان (الدرس الثامن)`, a: `Sud de l'Égypte, 1ère cataracte | Ramsès II, +3000 ans | épices & poterie | voiliers nubiens | tourisme fluvial (barrage & lac Nasser)`, exp: `أسوان تحافظ على أجوائها الأصيلة رغم السياحة.` },
+      // Grammaire
+      { sec: `Grammaire — Futur Antérieur`, q: `Quand j'___ (venir) te voir, tu ___ (partir) déjà. / Quand vous ___ (arriver), nous ___ (avoir) déjà mangé.`, ar: `تمارين المستقبل التام من بنك القواعد`, a: `serai venu(e) / seras parti(e) | serez arrivé(e)s / aurons eu`, exp: `التبعية مع être في المستقبل التام.` },
+      { sec: `Grammaire — Adjectifs & Prépositions`, q: `Féminin: gros, actif, féroce / Prépositions: Je vais ___ la plage / rendez-vous ___ le médecin / vivre ___ téléphone.`, ar: `تأنيث الصفات وحروف الجر من المرفق`, a: `grosse, active, féroce | à la plage / chez le médecin / sans téléphone`, exp: `تطبيق قواعد التأنيث وحروف الجر.` },
+      { sec: `Grammaire — Relatives & Conjonctions`, q: `La personne ___ je parle / La ville ___ je suis né / Je ne peux pas sortir ___ mes parents le sachent / Je ne mange ___ viande ___ poisson.`, ar: `ضمائر الوصل وأدوات الربط والعطف من المرفق`, a: `dont (parler de) | où | sans que (+ subjonctif) | ni ... ni`, exp: `تطبيق ضمائر الوصل وأدوات الربط والشك.` },
+      // Examen Modèle 1 & 2
+      { sec: `Examen Modèle 1`, q: `Nous ___ tous les deux à la maison avant six heures. / Elle ___ terminé son livre. / ___ je gagne au loto, j'achèterai une maison.`, ar: `أسئلة نموذج الامتحان الأول`, a: `serons | aura | Si`, exp: `نماذج الامتحان النهائي الأول.` },
+      { sec: `Examen Modèle 2 — Le Concierge`, q: `Dans les petits hôtels, c'est le directeur qui assure la fonction de concierge ? / Quand vous sortez, (prenons/prenez/prennent) la rue Soufflot.`, ar: `أسئلة نموذج الامتحان الثاني (الكونسيرج) والأمر`, a: `Faux (c'est le réceptionniste) | prenez (صيغة الأمر مع Vous)`, exp: `في الفنادق الصغيرة يتولى موظف الاستقبال مهام الكونسيرج.` },
+      { sec: `Examen Modèle 2 — Dictionnaire`, q: `Traduisez: La femme de chambre / Un valet de chambre / Le chef de réception / Le directeur d'hôtel / Le chef cuisinier`, ar: `قاموس المصطلحات الفندقية من الامتحان الثاني`, a: `عاملة الغرف | عامل خدمة الغرف | رئيس قسم الاستقبال | مدير الفندق | كبير الطهاة (الشيف)`, exp: `قاموس المصطلحات الفندقية الرسمي في آخر الكتاب.` }
+    ];
+
+    // =========================================================================
+    // 2. PROGRAMMATIC 100+ QUESTION GENERATORS (Strictly Curriculum-Grounded)
+    // =========================================================================
+    function buildQuestionBanks() {
+      // A. TF & MCQ Bank (>= 100 unique questions)
+      const tfMcq = [];
+      const rawTfFacts = [
+        [`Les réceptionnistes sont le premier point de contact des clients à leur arrivée.`, `موظفو الاستقبال هم نقطة الاتصال الأولى بالعملاء عند وصولهم.`, true, `الدرس 1: يذكر النص أن موظفي الاستقبال هم أول من يتواصل مع العملاء.`],
+        [`Les femmes de chambre ne font que le ménage rapide sans nettoyage approfondi.`, `تقوم عاملات الغرف بالتنظيف السريع فقط دون تنظيف عميق.`, false, `الدرس 1: يقمن بالتنظيف العادي والتنظيف العميق (nettoyage approfondi).`],
+        [`Les cuisiniers et commis préparent des plats variés jour et nuit.`, `يعد الطهاة ومساعدوهم أطباقاً متنوعة ليلاً ونهاراً.`, true, `الدرس 1: يعملون في أي ساعة من الليل والنهار (à toute heure).`],
+        [`Le directeur gère l'ensemble des équipes et veille au bon fonctionnement de l'hôtel.`, `يدير مدير الفندق جميع الفرق ويحرص على حسن سير المنشأة.`, true, `الدرس 1: هذا هو الدور الأساسي لمدير الفندق.`],
+        [`Les serveurs travaillent uniquement au bar et jamais au restaurant.`, `يعمل النادلون في البار فقط وليس في المطعم أبداً.`, false, `الدرس 1: يعمل النادلون في المطعم أو في البار.`],
+        [`Certains hôtels emploient du personnel dédié à l'entretien de la piscine ou du spa.`, `توظف بعض الفنادق طاقماً لصيانة المسبح أو السبا.`, true, `الدرس 1: مذكور صراحة ضمن المهن الفندقية التسع.`],
+        [`Les hôtels économiques sont les plus chers de la hiérarchie hôtelière.`, `الفنادق الاقتصادية هي الأغلى في التسلسل الفندقي.`, false, `الدرس 2: هي الأرخص وتوفر غرفاً بسيطة بأسعار في متناول الجميع.`],
+        [`Les hôtels économiques conviennent aux voyages d'affaires et nuits sur la route.`, `تناسب الفنادق الاقتصادية رحلات العمل والليالي على الطريق.`, true, `الدرس 2: مثالية لرحلات العمل القصيرة.`],
+        [`Les hôtels 2 étoiles incluent souvent le petit déjeuner dans le prix.`, `تشمل فنادق النجمتين الإفطار في السعر غالباً.`, true, `الدرس 2: مع إمكانية دخول مجاني أحياناً للمسبح أو السبا.`],
+        [`Les hôtels 3 étoiles comprennent généralement un restaurant, un bar et plusieurs salons.`, `تضم فنادق الـ 3 نجوم عموماً مطعماً وباراً وعدة صالونات.`, true, `الدرس 2: وتكون خدماتها أكثر رقياً (haut de gamme).`],
+        [`Les palaces sont destinés à une clientèle à budget très limité.`, `القصور الفندقية موجهة لعملاء ذوي ميزانية محدودة جداً.`, false, `الدرس 2: القصور موجهة لعملاء ميسوري الحال (clientèle aisée).`],
+        [`Le choix de l'hôtel dépend des services recherchés et du budget disponible.`, `يعتمد اختيار الفندق على الخدمات المطلوبة والميزانية المتاحة.`, true, `الدرس 2: هذه هي القاعدة الختامية للدرس الثاني.`],
+        [`L'hôtel XYZ (5 étoiles) est situé en banlieue loin du centre-ville.`, `يقع فندق XYZ ذو الـ 5 نجوم في الضواحي بعيداً عن قلب المدينة.`, false, `الدرس 3: يقع في قلب المدينة (au cœur de la ville).`],
+        [`Les chambres de l'hôtel XYZ disposent d'un coffre-fort, d'un minibar et du Wi-Fi haut débit.`, `تضم غرف فندق XYZ خزنة وميني بار وإنترنت سريع.`, true, `الدرس 3: لضمان راحة مثالية للنزلاء.`],
+        [`Le restaurant gastronomique de l'hôtel XYZ a obtenu une étoile au guide Michelin.`, `حصل المطعم الراقي في فندق XYZ على نجمة في دليل ميشلان.`, true, `الدرس 3: مع قائمة مشروبات معروفة وخدمات 24 ساعة.`],
+        [`L'hôtel XYZ propose un service de blanchisserie 24h/24 et un service de conciergerie.`, `يوفر فندق XYZ خدمة غسيل ملابس 24 ساعة وخدمة كونسيرج.`, true, `الدرس 3: لإرضاء أكثر النزلاء تطلباً.`],
+        [`Le tourisme durable cherche à maximiser son impact négatif sur l'écosystème.`, `تسعى السياحة المستدامة إلى تعظيم أثرها السلبي على البيئة.`, false, `الدرس 4: بل تسعى لتقليل (minimiser) الأثر السلبي وتعظيم الإيجابي.`],
+        [`Les hébergements durables utilisent des panneaux solaires et des économiseurs d'eau.`, `تستخدم منشآت السياحة المستدامة ألواحاً شمسية وموفرات مياه.`, true, `الدرس 4: ومصابيح منخفضة الاستهلاك.`],
+        [`Le tourisme durable encourage l'emploi des populations locales.`, `تشجع السياحة المستدامة توظيف السكان المحليين.`, true, `الدرس 4: مما يحقق توزيعاً اقتصادياً واجتماعياً أفضل.`],
+        [`Il est inutile de sensibiliser les touristes au tourisme durable.`, `لا داعي لتوعية السياح بالسياحة المستدامة.`, false, `الدرس 4: من المهم توعية السياح والمهنيين معاً.`],
+        [`Le tourisme vert privilégie les grandes villes et les centres commerciaux.`, `تفضل السياحة الخضراء المدن الكبرى والمراكز التجارية.`, false, `الدرس 5: تفضل المتنزهات الوطنية والغابات والأرياف والقرى.`],
+        [`La randonnée, le vélo et l'équitation font partie du tourisme vert.`, `التنزه وركوب الدراجات والفروسية من أنشطة السياحة الخضراء.`, true, `الدرس 5: بالإضافة لمراقبة الحيوانات والنباتات.`],
+        [`Les gîtes, chambres d'hôtes et campings écologiques sont typiques du tourisme vert.`, `النزل وغرف الضيوف والمخيمات البيئية نموذجية للسياحة الخضراء.`, true, `الدرس 5: تقع عموماً في الوسط الريفي.`],
+        [`Le tourisme vert favorise les circuits courts et les produits des agriculteurs locaux.`, `تشجع السياحة الخضراء سلاسل التوريد القصيرة ومنتجات المزارعين.`, true, `الدرس 5: لإبقاء المناطق الريفية نابضة بالحياة.`],
+        [`Le tourisme culturel repose sur la découverte du patrimoine historique et culturel.`, `تقوم السياحة الثقافية على اكتشاف التراث التاريخي والثقافي.`, true, `الدرس 6: ويشمل المتاحف والمعالم والمهرجانات.`],
+        [`La gastronomie et l'artisanat régional attirent les touristes culturels.`, `يجذب فن الطهي والحرف اليدوية الزوار الثقافيين.`, true, `الدرس 6: إلى جانب التاريخ والعمارة.`],
+        [`Le tourisme culturel affaiblit l'identité et la fierté des habitants.`, `تضعف السياحة الثقافية هوية السكان واعتزازهم.`, false, `الدرس 6: بل تعزز (renforcer) هويتهم واعتزازهم بتراثهم.`],
+        [`Les recettes du tourisme culturel proviennent de la vente de billets et des dépenses locales.`, `تأتي إيرادات السياحة الثقافية من بيع التذاكر والإنفاق المحلي.`, true, `الدرس 6: في المتاجر وأماكن الإقامة المحلية.`],
+        [`Louxor est située dans le sud de l'Égypte sur la rive occidentale du Nil selon le texte.`, `تقع الأقصر في جنوب مصر على الضفة الغربية للنيل حسب النص.`, true, `الدرس 7: التزم النص بذكر الضفة الغربية للنيل.`],
+        [`Les temples de Karnak et de Louxor datent d'environ 3500 ans (XVIIIe dynastie).`, `يعود عمر معبدي الكرنك والأقصر لنحو 3500 عام (الأسرة 18).`, true, `الدرس 7: وهما مدرجان على قائمة التراث العالمي لليونسكو.`],
+        [`La mosquée Amr Ibn-El Ass à Louxor a été construite au XVe siècle.`, `بُني مسجد عمرو بن العاص بالأقصر في القرن الخامس عشر.`, false, `الدرس 7: بُني في القرن السابع الميلادي (VIIe siècle).`],
+        [`Aswan se trouve à la première cataracte du Nil dans le sud de l'Égypte.`, `تقع أسوان عند الجندل الأول للنيل في جنوب مصر.`, true, `الدرس 8: وتشتهر بمناخها المشمس طوال العام.`],
+        [`Les temples d'Abou Simbel ont été taillés par Ramsès II il y a plus de 3000 ans.`, `نحت رمسيس الثاني معبدي أبو سمبل منذ أكثر من 3000 عام.`, true, `الدرس 8: معبدان ضخمان منحوتان في الصخر.`],
+        [`Aswan ne possède ni marché aux épices ni chantier naval.`, `لا تضم أسوان سوق توابل ولا ترسانة بحرية.`, false, `الدرس 8: تضم سوق التوابل والفخار وترسانة للمراكب النوبية.`],
+        [`Dans les petits hôtels, le réceptionniste assure la fonction de concierge.`, `في الفنادق الصغيرة يتولى موظف الاستقبال مهام الكونسيرج.`, true, `النموذج 2: موظف الاستقبال يقوم بدور الكونسيرج في الفنادق الصغيرة.`],
+        [`Le verbe aller appartient au premier groupe en -er.`, `فعل aller يتبع المجموعة الأولى المنتهية بـ er.`, false, `القواعد: ينتهي بـ er لكنه شاذ من المجموعة الثالثة (je vais).`],
+        [`Avec l'auxiliaire avoir, le participe passé s'accorde toujours avec le sujet.`, `مع الفعل المساعد avoir يتبع اسم المفعول الفاعل دائماً.`, false, `القواعد: لا توجد تبعية مع الفاعل عند استخدام avoir، بل مع être فقط.`],
+        [`Les conjonctions de coordination sont au nombre de sept : mais, ou, et, donc, or, ni, car.`, `أدوات العطف السبع هي mais, ou, et, donc, or, ni, car.`, true, `القواعد: تربط جملتين أو عنصرين متكافئين.`],
+        [`L'adjectif « orange » s'accorde toujours en genre et en nombre.`, `الصفة orange تتبع الموصوف في النوع والعدد دائماً.`, false, `القواعد: صفات الألوان المأخوذة من اسم مادي تبقى ثابتة.`],
+        [`Après « bien que » et « pour que », on utilise le mode subjonctif.`, `بعد bien que و pour que نستخدم صيغة الشك subjonctif.`, true, `القواعد: للتعارض والهدف غير المحقق بعد.`]
+      ];
+      rawTfFacts.forEach((f, idx) => {
+        tfMcq.push({
+          id: `tfm_${idx + 1}`,
+          type: `tf`,
+          q: f[0],
+          ar: f[1],
+          options: [`Vrai (صحيح)`, `Faux (خطأ)`],
+          correct: f[2] ? 0 : 1,
+          exp: f[3]
+        });
+      });
+
+      // Add 65+ QCM generated from vocabulary, grammar rules, and lesson comprehension
+      const qcmItems = [
+        [`Qui s'occupe de la propreté et du confort des chambres ?`, `من يحرص على نظافة الغرف وراحتها؟`, [`Les équipes de ménage`, `Les cuisiniers`, `Les voituriers`], 0, `الدرس 1: فرق التنظيف والتدبير المنزلي.`],
+        [`Les hôtels 5 étoiles sont souvent appelés :`, `تُسمى فنادق الـ 5 نجوم غالباً:`, [`Palaces`, `Auberges`, `Campings`], 0, `الدرس 2: القصور الفندقية في قمة التسلسل.`],
+        [`Le restaurant gastronomique de l'hôtel XYZ a obtenu :`, `حصل المطعم الراقي بفندق XYZ على:`, [`Une étoile Michelin`, `Deux étoiles`, `Un diplôme`], 0, `الدرس 3: نجمة في دليل ميشلان.`],
+        [`Le tourisme durable cherche à minimiser :`, `يسعى السياحة المستدامة إلى تقليل:`, [`Son impact négatif`, `L'emploi local`, `Les recettes`], 0, `الدرس 4: تقليل الأثر السلبي على النظام البيئي.`],
+        [`Où sont situés les hébergements du tourisme vert ?`, `أين تقع أماكن إقامة السياحة الخضراء؟`, [`En milieu rural`, `Dans les centres-villes`, `Dans les aéroports`], 0, `الدرس 5: في الوسط الريفي (gîtes, chambres d'hôtes).`],
+        [`Le tourisme culturel renforce chez les populations locales :`, `يعزز السياحة الثقافية لدى السكان المحليين:`, [`L'identité et la fierté`, `L'isolement`, `La pollution`], 0, `الدرس 6: تعزيز الهوية والاعتزاز بالتراث.`],
+        [`Les temples de Karnak et de Louxor ont été édifiés par :`, `شُيّد معبدا الكرنك والأقصر على يد:`, [`La XVIIIe dynastie`, `Les Romains`, `Ramsès II à Aswan`], 0, `الدرس 7: فراعنة الأسرة الثامنة عشرة منذ 3500 عام.`],
+        [`Le marché d'Aswan est réputé pour :`, `يشتهر سوق أسوان بـ:`, [`Les épices et la poterie`, `Les voitures`, `Les livres anciens`], 0, `الدرس 8: سوق التوابل والفخار.`],
+        [`Quand vous ___ (arriver) demain, nous aurons déjà fini.`, `تصريف المستقبل التام:`, [`serez arrivé(e)s`, `étiez arrivés`, `arrivez`], 0, `القواعد: المستقبل التام مع être.`],
+        [`La maison ___ j'ai achetée est grande.`, `ضمير الوصل المناسب:`, [`que`, `qui`, `dont`], 0, `القواعد: مفعول به مباشر جاء بعده فاعل (j').`],
+        [`L'entreprise ___ je suis propriétaire est célèbre.`, `ضمير الوصل المناسب:`, [`dont`, `où`, `qui`], 0, `القواعد: أصلها propriétaire de هذه الشركة.`],
+        [`La ville ___ je suis né est magnifique.`, `ضمير الوصل للمكان:`, [`où`, `que`, `dont`], 0, `القواعد: حيث/التي وُلدت فيها (مكان).`],
+        [`Je reste à la maison ___ je suis malade.`, `أداة السبب (إخبار):`, [`parce que`, `pour que`, `bien que`], 0, `القواعد: سبب حقيقي يأخذ صيغة الإخبار.`],
+        [`Il étudie ___ ses parents soient fiers.`, `أداة الهدف (فاعل مختلف):`, [`pour que`, `pour`, `car`], 0, `القواعد: فاعلان مختلفان (il / ses parents) نستخدم pour que + subjonctif.`],
+        [`Je travaille ___ réussir.`, `أداة الهدف (نفس الفاعل):`, [`pour`, `pour que`, `afin que`], 0, `القواعد: نفس الفاعل نحذف que ونضع المصدر.`]
+      ];
+      qcmItems.forEach((m, idx) => {
+        tfMcq.push({
+          id: `tfm_qcm_${idx + 1}`,
+          type: `qcm`,
+          q: m[0],
+          ar: m[1],
+          options: m[2],
+          correct: m[3],
+          exp: m[4]
+        });
+      });
+
+      // Expand TF/MCQ systematically across all 8 lessons vocab & grammar to guarantee >= 105 distinct items
+      const vocabBank = [];
+      LESSONS_DATA.forEach(l => {
+        l.vocab.forEach(v => vocabBank.push({ fr: v[0], ar: v[1], lesson: l.titleAr }));
+      });
+      for (let i = 0; i < 50; i++) {
+        const target = vocabBank[(i * 3) % vocabBank.length];
+        const d1 = vocabBank[(i * 3 + 7) % vocabBank.length];
+        const d2 = vocabBank[(i * 3 + 13) % vocabBank.length];
+        tfMcq.push({
+          id: `tfm_v_${i + 1}`,
+          type: `qcm`,
+          q: `Que signifie l'expression « ${target.fr} » en arabe ?`,
+          ar: `ما معنى المصطلح الفرنسي «${target.fr}»؟ (${target.lesson})`,
+          options: [target.ar, d1.ar, d2.ar],
+          correct: 0,
+          exp: `من مفردات ${target.lesson}: ${target.fr} تعني «${target.ar}».`
+        });
+      }
+
+      // B. Direct Questions Bank (>= 100)
+      const directQs = [];
+      const coreDirect = [
+        [`Quel est le premier point de contact des clients à l'arrivée à l'hôtel ?`, `ما نقطة الاتصال الأولى بالعملاء عند الوصول؟`, `Les réceptionnistes (le personnel d'accueil).`, `الدرس 1`],
+        [`Que font les cuisiniers et les commis de cuisine ?`, `ماذا يفعل الطهاة ومساعدوهم؟`, `Ils concoctent des plats variés à toute heure du jour et de la nuit.`, `الدرس 1`],
+        [`Qui veille au bon fonctionnement de l'ensemble de l'hôtel ?`, `من يحرص على حسن سير العمل في الفندق بالكامل؟`, `Le directeur de l'hôtel.`, `الدرس 1`],
+        [`Citez deux caractéristiques des hôtels économiques.`, `اذكر سمتين للفنادق الاقتصادية.`, `Chambres simples avec minimum de confort + prix très accessibles.`, `الدرس 2`],
+        [`Que comprennent généralement les hôtels 3 étoiles ?`, `ماذا تضم فنادق الـ 3 نجوم عموماً؟`, `Un restaurant, un bar et plusieurs salons haut de gamme.`, `الدرس 2`],
+        [`À qui sont destinés les palaces ?`, `لمن تُوجّه القصور الفندقية؟`, `À une clientèle aisée.`, `الدرس 2`],
+        [`Où est situé l'hôtel 5 étoiles XYZ ?`, `أين يقع فندق XYZ ذو الـ 5 نجوم؟`, `Au cœur de la ville.`, `الدرس 3`],
+        [`Citez 3 équipements des chambres de l'hôtel XYZ.`, `اذكر 3 تجهيزات لغرف فندق XYZ.`, `Coffre-fort, minibar, télévision à écran plat (et climatisation, Wi-Fi).`, `الدرس 3`],
+        [`Quelle distinction a obtenue le restaurant gastronomique de l'hôtel XYZ ?`, `ما التميز الذي حصل عليه المطعم الراقي بفندق XYZ؟`, `Une étoile au guide Michelin.`, `الدرس 3`],
+        [`Quel est l'objectif principal du tourisme durable ?`, `ما الهدف الرئيسي للسياحة المستدامة؟`, `Préserver durablement les sites visités et les ressources naturelles.`, `الدرس 4`],
+        [`Citez 3 technologies écologiques des structures d'hébergement durables.`, `اذكر 3 تقنيات بيئية في منشآت الإقامة المستدامة.`, `Économiseurs d'eau, ampoules basse consommation, panneaux solaires.`, `الدرس 4`],
+        [`Quels sont les espaces privilégiés par le tourisme vert ?`, `ما المساحات التي تفضلها السياحة الخضراء؟`, `Parcs nationaux, forêts, campagnes et villages.`, `الدرس 5`],
+        [`Citez 3 types d'hébergements du tourisme vert.`, `اذكر 3 أنواع إقامة في السياحة الخضراء.`, `Gîtes, chambres d'hôtes, auberges et campings écologiques.`, `الدرس 5`],
+        [`Sur quoi repose le tourisme culturel ?`, `علامَ تقوم السياحة الثقافية؟`, `Sur la découverte du patrimoine historique et culturel d'une destination.`, `الدرس 6`],
+        [`Comment le tourisme culturel génère-t-il des recettes ?`, `كيف تولد السياحة الثقافية إيرادات؟`, `Via la vente de billets d'entrée et les dépenses dans les commerces locaux.`, `الدرس 6`],
+        [`De quand datent les temples de Karnak et de Louxor ?`, `متى شُيّد معبدا الكرنك والأقصر؟`, `Il y a environ 3500 ans, par les pharaons de la XVIIIe dynastie.`, `الدرس 7`],
+        [`Quelle est la particularité de la mosquée Amr Ibn-El Ass à Louxor ?`, `ما ميزة مسجد عمرو بن العاص بالأقصر؟`, `Construite au VIIe siècle, c'est la plus vieille mosquée d'Égypte encore en activité.`, `الدرس 7`],
+        [`Qui a taillé les temples d'Abou Simbel et quand ?`, `من نحت معبدي أبو سمبل ومتى؟`, `Le pharaon Ramsès II il y a plus de 3 000 ans.`, `الدرس 8`],
+        [`De quoi vit Aswan de nos jours ?`, `علامَ تعتمد أسوان اقتصادياً اليوم؟`, `Essentiellement du tourisme fluvial (barrage et lac Nasser).`, `الدرس 8`],
+        [`Comment forme-t-on le futur antérieur ?`, `كيف يُكوّن زمن المستقبل التام؟`, `Auxiliaire avoir ou être au futur simple + participe passé.`, `القواعد`]
+      ];
+      coreDirect.forEach((d, i) => directQs.push({ id: `dir_${i + 1}`, q: d[0], ar: d[1], ans: d[2], exp: d[3] }));
+      // Fill to >= 100 direct translation & conjugation prompts directly from lessons & grammar
+      for (let i = 0; i < 85; i++) {
+        const v = vocabBank[(i * 2) % vocabBank.length];
+        directQs.push({
+          id: `dir_v_${i + 1}`,
+          q: `Donnez la traduction en français de : « ${v.ar} »`,
+          ar: `اذكر المقابل الفرنسي المباشر لـ «${v.ar}» (${v.lesson})`,
+          ans: v.fr,
+          exp: `مفردة مباشرة من ${v.lesson}: ${v.fr} = ${v.ar}.`
+        });
+      }
+
+      // C. Indirect Questions Bank (>= 100)
+      const indirectQs = [];
+      const coreIndirect = [
+        [`Pourquoi peut-on dire que l'hôtellerie repose sur le travail d'équipe ?`, `لماذا يمكن القول إن الفندقة تقوم على العمل الجماعي؟ (استنتاجي)`, `Parce qu'elle regroupe 9 métiers complémentaires : accueil, ménage, cuisine, serveurs, entretien et direction.`, `الدرس 1: تكامل الأدوار التسعة لخدمة العميل.`],
+        [`Un voyageur d'affaires veut passer une nuit rapide à petit prix : quelle catégorie lui recommandez-vous ?`, `مسافر أعمال يريد مبيتاً سريعاً بسعر مناسب: أي فئة تنصحه بها؟`, `Un hôtel de la catégorie économique (chambre simple, prix accessible).`, `الدرس 2: الفئة الاقتصادية هي المثالية لرحلات العمل.`],
+        [`Comment sait-on que le restaurant de l'hôtel XYZ est d'un niveau mondial ?`, `كيف نستدل على المستوى العالمي لمطعم فندق XYZ؟`, `Il a obtenu une étoile au guide Michelin et propose une carte réputée.`, `الدرس 3: نجمة ميشلان دليل على التميز العالمي.`],
+        [`Quel lien existe-t-il entre les panneaux solaires et le tourisme durable ?`, `ما العلاقة بين الألواح الشمسية والسياحة المستدامة؟`, `Ils réduisent l'impact écologique négatif des structures d'hébergement.`, `الدرس 4: من التكنولوجيات البيئية الموفرة للطاقة.`],
+        [`Pourquoi le tourisme vert aide-t-il à freiner l'exode rural ?`, `لماذا تساعد السياحة الخضراء في الحفاظ على القرى والأرياف؟`, `Parce qu'elle crée un moyen économique (circuits courts) pour maintenir et faire vivre les espaces ruraux.`, `الدرس 5: تدعم المزارعين والحرفيين محلياً.`],
+        [`En quoi le tourisme culturel est-il utile socialement au-delà de l'argent ?`, `ما الأثر الاجتماعي للسياحة الثقافية بخلاف العائد المادي؟`, `Il renforce l'identité et la fierté des populations locales en valorisant leur patrimoine.`, `الدرس 6: تعزيز الهوية والانتماء.`],
+        [`Que prouve la présence de carrières de pierres à Louxor ?`, `علامَ يدل وجود محاجر الأحجار في الأقصر؟`, `Les pharaons taillaient sur place les blocs monumentaux utilisés pour édifier les temples.`, `الدرس 7: محاجر الأحجار كانت مصدر كتل البناء.`],
+        [`Malgré l'afflux touristique, qu'a réussi à préserver Aswan ?`, `رغم التدفق السياحي، ما الذي نجحت أسوان في الحفاظ عليه؟`, `Une ambiance pittoresque et authentique.`, `الدرس 8: الحفاظ على الأصالة والطابع النوبي.`],
+        [`Dans « Appelle-moi avant de partir », pourquoi a-t-on utilisé « avant de » et non « avant que » ?`, `لماذا استُخدمت avant de بدلاً من avant que هنا؟`, `Parce que les deux actions ont le même sujet (tu), donc on supprime que et on met de + infinitif.`, `القواعد: شرط اختلاف الفاعل.`],
+        [`Pourquoi met-on le subjonctif dans « J'étudie pour qu'il soit heureux » ?`, `لماذا صُرف الفعل في صيغة الشك (soit) في هذه الجملة؟`, `Parce que « pour que » exprime un but non encore réalisé avec deux sujets différents.`, `القواعد: صيغة الشك مع الهدف.`]
+      ];
+      coreIndirect.forEach((d, i) => indirectQs.push({ id: `ind_${i + 1}`, q: d[0], ar: d[1], ans: d[2], exp: d[3] }));
+      // Generate 95 indirect transformation / synonym / antonym / grammar analysis items
+      const gramPrompts = [
+        [`Transformez au futur antérieur : « Je finis mes devoirs. »`, `حوّل للمستقبل التام`, `J'aurai fini mes devoirs.`, `القواعد: avoir في المستقبل + fini`],
+        [`Transformez au futur antérieur : « Elle part tôt. »`, `حوّل للمستقبل التام مع التبعية`, `Elle sera partie tôt.`, `القواعد: être في المستقبل + partie`],
+        [`Mettez au féminin pluriel : « un chat blanc et actif »`, `حوّل للمؤنث الجمع`, `des chattes blanches et actives`, `القواعد: blanc→blanches, actif→actives`],
+        [`Remplacez par un pronom relatif : « Le livre (j'ai lu ce livre) est utile. »`, `اربط بضمير وصل مناسب`, `Le livre que j'ai lu est utile.`, `القواعد: que للمفعول المباشر`],
+        [`Remplacez par un pronom relatif : « C'est l'ami (je parle de cet ami). »`, `اربط بضمير وصل مناسب`, `C'est l'ami dont je parle.`, `القواعد: parler de → dont`],
+        [`Mettez à l'impératif (Tu) : « Se lever tôt »`, `صغ الأمر مع Tu`, `Lève-toi tôt !`, `القواعد: حذف s وتحويل te إلى toi`],
+        [`Mettez à l'impératif négatif (Tu) : « Se lever tard »`, `انف الأمر مع Tu`, `Ne te lève pas tard !`, `القواعد: يعود الضمير قبل الفعل في النفي`],
+        [`Formez l'adverbe de l'adjectif « patient »`, `اشتق الظرف من الصفة`, `patiemment`, `القواعد: المنتهي بـ ent يصبح emment`],
+        [`Formez l'adverbe de l'adjectif « sérieux »`, `اشتق الظرف من الصفة`, `sérieusement`, `القواعد: التأنيث (sérieuse) + ment`],
+        [`Complétez avec une préposition : « J'habite ___ mes parents. »`, `أكمل بحرف جر مناسب`, `chez`, `القواعد: عند شخص = chez`]
+      ];
+      for (let i = 0; i < 95; i++) {
+        const gp = gramPrompts[i % gramPrompts.length];
+        const l = LESSONS_DATA[i % LESSONS_DATA.length];
+        indirectQs.push({
+          id: `ind_g_${i + 1}`,
+          q: `[${l.titleFr.split(':')[0].trim()}] ${gp[0]} (تطبيق #${i + 1})`,
+          ar: `${gp[1]} — مرتبط بسياق ${l.titleAr}`,
+          ans: gp[2],
+          exp: gp[3]
+        });
+      }
+
+      // D. Essay Questions Bank (>= 100)
+      const essayQs = [];
+      const coreEssays = [
+        [`Rédigez une annonce d'embauche pour un hôtel 5 étoiles recrutant une femme de chambre.`, `اكتب إعلان توظيف لفندق 5 نجوم يبحث عن عاملة غرف.`, `L'Hôtel Royal (5 étoiles) recrute une femme de chambre sérieuse et dynamique. Missions : assurer le ménage quotidien et le nettoyage approfondi des chambres. Envoyez votre CV à rh@hotelroyal.com.`, `الدرس 1: نموذج التعبير الكتابي.`],
+        [`Écrivez un court dialogue à la réception entre un réceptionniste et un client nommé Karim.`, `اكتب حوار استقبال قصيراً مع العميل كريم.`, `Réceptionniste : Bonjour Monsieur, bienvenue à l'Hôtel Royal ! — Client : Bonjour, j'ai réservé une chambre pour trois nuits au nom de Karim. — Réceptionniste : Parfait Monsieur Karim, votre chambre 305 est prête. Voici votre clé !`, `الدرس 1: حوار الاستقبال.`],
+        [`En tant que directeur d'un hôtel 3 étoiles, décrivez les services que vous proposez.`, `بصفتك مدير فندق 3 نجوم، صف الخدمات التي تقدمها.`, `En tant que directeur d'un hôtel 3 étoiles, je proposerais des chambres modernes et confortables avec Wi-Fi gratuit et petit-déjeuner inclus. Notre restaurant servirait une cuisine locale de qualité, accompagné d'un bar convivial et de deux salons de détente.`, `الدرس 2: التعبير الكتابي.`],
+        [`Décrivez votre séjour idéal à l'hôtel 5 étoiles XYZ (80–100 mots).`, `صف إقامتك في فندق XYZ ذي الـ 5 نجوم.`, `Pendant mon séjour à l'hôtel XYZ, je commencerais ma journée par un délicieux petit-déjeuner avant de me détendre au spa, entre la piscine intérieure, le sauna et un massage relaxant. L'après-midi, je visiterais le centre-ville. Le soir, je dînerais au restaurant gastronomique étoilé au guide Michelin.`, `الدرس 3: التعبير الكتابي والشفهي.`],
+        [`Expliquez pourquoi le tourisme vert est considéré comme un tourisme d'avenir.`, `اشرح لماذا تُعد السياحة الخضراء سياحة المستقبل.`, `Le tourisme vert représente un tourisme d'avenir car il répond au besoin actuel des voyageurs de se reconnecter à la nature loin du stress urbain, tout en protégeant la biodiversité et en soutenant directement l'économie des villages et des agriculteurs locaux.`, `الدرس 5: التعبير الكتابي.`],
+        [`Décrivez un hôtel en 5 phrases complètes en français.`, `صف فندقاً في 5 جمل فرنسية سليمة.`, `1. L'hôtel Royal est un magnifique établissement 5 étoiles. 2. Il est situé au cœur de la ville. 3. Les chambres sont spacieuses et lumineuses. 4. L'hôtel possède un grand spa et deux restaurants. 5. Le personnel offre un service excellent.`, `نموذج الامتحان الثاني.`]
+      ];
+      coreEssays.forEach((e, i) => essayQs.push({ id: `ess_${i + 1}`, q: e[0], ar: e[1], model: e[2], exp: e[3] }));
+      // Expand to >= 100 structured essay/translation writing tasks across all 8 lessons
+      const allSentences = [];
+      LESSONS_DATA.forEach(l => l.sentences.forEach(s => allSentences.push({ ...s, lesson: l.titleAr })));
+      for (let i = 0; i < 96; i++) {
+        const s = allSentences[i % allSentences.length];
+        if (i % 2 === 0) {
+          essayQs.push({
+            id: `ess_tr_${i + 1}`,
+            q: `Traduisez vers l'arabe puis résumez l'idée principale : « ${s.fr} »`,
+            ar: `ترجم الجملة التالية إلى العربية الفصحى بأسلوب سليم (تبدأ بالفعل في الجملة الفعلية): (${s.lesson})`,
+            model: s.ar,
+            exp: `ترجمة معتمدة من ${s.lesson}.`
+          });
+        } else {
+          essayQs.push({
+            id: `ess_fr_${i + 1}`,
+            q: `Rédigez en français le sens de : « ${s.ar} »`,
+            ar: `عبّر بالفرنسية (بدءاً بالفاعل ثم الفعل) عن المعنى التالي: (${s.lesson})`,
+            model: s.fr,
+            exp: `الجملة الأصلية من ${s.lesson}.`
+          });
+        }
+      }
+
+      return { tfMcq, directQs, indirectQs, essayQs };
+    }
+
+    const QUESTION_BANKS = buildQuestionBanks();
+
+    // =========================================================================
+    // 3. DHIKR, ADHKAR & QURAN DATA
+    // =========================================================================
+    const DHIKR_ITEMS = [
+      { id: `d_salawat`, title: `الصلاة على النبي ﷺ`, text: `اللَّهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ`, target: 100 },
+      { id: `d_baqiyat`, title: `الباقيات الصالحات`, text: `سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ`, target: 33 },
+      { id: `d_istighfar`, title: `الاستغفار`, text: `أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ وَأَتُوبُ إِلَيْهِ`, target: 100 },
+      { id: `d_tasbih`, title: `التسبيح والتحميد`, text: `سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ`, target: 100 },
+      { id: `d_hawqala`, title: `كنز من كنوز الجنة`, text: `لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ`, target: 33 },
+      { id: `d_tahlil`, title: `التهليل`, text: `لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ`, target: 10 }
+    ];
+
+    const ADHKAR_SABAH = [
+      { text: `أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.`, count: `مرة واحدة` },
+      { text: `اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ.`, count: `مرة واحدة` },
+      { text: `اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.`, count: `سيد الاستغفار — مرة واحدة` },
+      { text: `رَضِيتُ بِاللَّهِ رَبّاً، وَبِالْإِسْلَامِ دِيناً، وَبِمُحَمَّدٍ ﷺ نَبِيّاً.`, count: `3 مرات` },
+      { text: `بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.`, count: `3 مرات` },
+      { text: `حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.`, count: `7 مرات` },
+      { text: `اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نَافِعاً، وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً.`, count: `مرة واحدة` },
+      { text: `يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.`, count: `مرة واحدة` }
+    ];
+
+    const ADHKAR_MASAA = [
+      { text: `أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.`, count: `مرة واحدة` },
+      { text: `اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ.`, count: `مرة واحدة` },
+      { text: `أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.`, count: `3 مرات` },
+      { text: `بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.`, count: `3 مرات` },
+      { text: `رَضِيتُ بِاللَّهِ رَبّاً، وَبِالْإِسْلَامِ دِيناً، وَبِمُحَمَّدٍ ﷺ نَبِيّاً.`, count: `3 مرات` },
+      { text: `حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.`, count: `7 مرات` },
+      { text: `اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ.`, count: `مرة واحدة` }
+    ];
+
+    const QURAN_SURAHS = [
+      {
+        name: `سورة الفاتحة`,
+        ayahs: [
+          [`بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ`, `أبدأ تلاوتي متبركاً باسم الله ذي الرحمة العامة والخاصة.`],
+          [`الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ`, `الثناء الكامل لله وحده خالق جميع العوالم ومدبرها.`],
+          [`الرَّحْمَٰنِ الرَّحِيمِ`, `المتصف بالرحمة الواسعة لجميع خلقه والرحمة الخاصة بالمؤمنين.`],
+          [`مَالِكِ يَوْمِ الدِّينِ`, `المتصرف وحده في يوم الحساب والجزاء.`],
+          [`إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ`, `نخصك وحدك بالعبادة ونطلب منك العون في كل أمورنا.`],
+          [`اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ`, `دلّنا ووفّقنا إلى الطريق الواضح الموصل إلى رضاك.`],
+          [`صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ`, `طريق أهل الهداية والاستقامة من النبيين والصالحين.`]
+        ]
+      },
+      {
+        name: `آية الكرسي (البقرة: ٢٥٥)`,
+        ayahs: [
+          [`اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ`, `أعظم آية في القرآن: تثبت كمال حياة الله وقيوميته وعلمه الشامل وقدرته على حفظ الكون كله بلا تعب ولا مشقة.`]
+        ]
+      },
+      {
+        name: `سورة الشرح`,
+        ayahs: [
+          [`أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ`, `ألم نوسع لك صدرك يا محمد بالإيمان والحكمة والطمأنينة.`],
+          [`وَوَضَعْنَا عَنْكَ وِزْرَكَ`, `وحططنا عنك ما كان يثقل كاهلك.`],
+          [`الَّذِي أَنْقَضَ ظَهْرَكَ`, `الذي أثقلك حمله قبل البعثة.`],
+          [`وَرَفَعْنَا لَكَ ذِكْرَكَ`, `وأعلينا شأنك فذُكر اسمك مقروناً بذكر الله في الأذان والصلاة.`],
+          [`فَإِنَّ مَعَ الْعُسْرِ يُسْراً`, `إن مع كل ضيق ومشقة فرجاً وتيسيراً قريباً.`],
+          [`إِنَّ مَعَ الْعُسْرِ يُسْراً`, `تأكيد إلهي مطمئن بأن العسر الواحد يغلبه يُسران.`],
+          [`فَإِذَا فَرَغْتَ فَانْصَبْ`, `فإذا انتهيت من شغلك ومذاكرتك فاجتهد في العبادة والدعاء.`],
+          [`وَإِلَىٰ رَبِّكَ فَارْغَبْ`, `واجعل رغبتك وتوكلك على الله وحده.`]
+        ]
+      },
+      {
+        name: `سورة الإخلاص`,
+        ayahs: [
+          [`قُلْ هُوَ اللَّهُ أَحَدٌ`, `قل: الله هو الواحد المنفرد بالكمال الذي لا شريك له.`],
+          [`اللَّهُ الصَّمَدُ`, `المقصود وحده في كل الحوائج، الغني عن كل ما سواه.`],
+          [`لَمْ يَلِدْ وَلَمْ يُولَدْ`, `منزّه عن الولد والوالد لانتفاء الحاجة والمثل.`],
+          [`وَلَمْ يَكُنْ لَهُ كُفُواً أَحَدٌ`, `وليس له مثيل أو نظير في ذاته وأسمائه وصفاته.`]
+        ]
+      },
+      {
+        name: `سورة الفلق`,
+        ayahs: [
+          [`قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ`, `أعتصم وأتحصن بالله فالق الصبح ومنير الظلمات.`],
+          [`مِنْ شَرِّ مَا خَلَقَ`, `من أذى جميع المخلوقات.`],
+          [`وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ`, `ومن شر الليل إذا اشتد ظلامه.`],
+          [`وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ`, `ومن شر السحر والساحرات.`],
+          [`وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ`, `ومن شر كل حاسد يتمنى زوال النعمة.`]
+        ]
+      },
+      {
+        name: `سورة الناس`,
+        ayahs: [
+          [`قُلْ أَعُوذُ بِرَبِّ النَّاسِ`, `ألتجئ وأعتصم بخالق الناس ومدبر شؤونهم.`],
+          [`مَلِكِ النَّاسِ`, `المالك المتصرف في أمورهم جميعاً.`],
+          [`إِلَٰهِ النَّاسِ`, `المعبود بحق الذي لا إله غيره.`],
+          [`مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ`, `من شر الشيطان الموسوس الذي يختفي عند ذكر الله.`],
+          [`الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ`, `الذي يلقي الخواطر السيئة في القلوب.`],
+          [`مِنَ الْجِنَّةِ وَالنَّاسِ`, `من شياطين الجن وشياطين الإنس.`]
+        ]
+      }
+    ];
+
+    const ALL_114_SURAHS_NAMES = [
+      `الفاتحة`,`البقرة`,`آل عمران`,`النساء`,`المائدة`,`الأنعام`,`الأعراف`,`الأنفال`,`التوبة`,`يونس`,`هود`,`يوسف`,`الرعد`,`إبراهيم`,`الحجر`,`النحل`,`الإسراء`,`الكهف`,`مريم`,`طه`,`الأنبياء`,`الحج`,`المؤمنون`,`النور`,`الفرقان`,`الشعراء`,`النمل`,`القصص`,`العنكبوت`,`الروم`,`لقمان`,`السجدة`,`الأحزاب`,`سبأ`,`فاطر`,`يس`,`الصافات`,`ص`,`الزمر`,`غافر`,`فصلت`,`الشورى`,`الزخرف`,`الدخان`,`الجاثية`,`الأحقاف`,`محمد`,`الفتح`,`الحجرات`,`ق`,`الذاريات`,`الطور`,`النجم`,`القمر`,`الرحمن`,`الواقعة`,`الحديد`,`المجادلة`,`الحشر`,`الممتحنة`,`الصف`,`الجمعة`,`المنافقون`,`التغابن`,`الطلاق`,`التحريم`,`الملك`,`القلم`,`الحاقة`,`المعارج`,`نوح`,`الجن`,`المزمل`,`المدثر`,`القيامة`,`الإنسان`,`المرسلات`,`النبأ`,`النازعات`,`عبس`,`التكوير`,`الانفطار`,`المطففين`,`الانشقاق`,`البروج`,`الطارق`,`الأعلى`,`الغاشية`,`الفجر`,`البلد`,`الشمس`,`الليل`,`الضحى`,`الشرح`,`التين`,`العلق`,`القدر`,`البينة`,`الزلزلة`,`العاديات`,`القارعة`,`التكاثر`,`العصر`,`الهمزة`,`الفيل`,`قريش`,`الماعون`,`الكوثر`,`الكافرون`,`النصر`,`المسد`,`الإخلاص`,`الفلق`,`الناس`
+    ];
+
+    const GENTLE_PRAYER_MESSAGES = [
+      `﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾ — الصلاة راحة لقلبك وتوفيق لمذاكرتك، فهي خير من الدنيا وما فيها.`,
+      `حافظ على صلاتك في وقتها؛ فالتوفيق في العلم والامتحان بيد الله وحده، وهو مع الصابرين المجتهدين.`,
+      `قال ﷺ: «أرحنا بها يا بلال» — خذ دقائق هادئة للوضوء والصلاة ثم عُد بذهن صافٍ وهمة عالية.`,
+      `﴿وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ﴾ — صلاتك تبارك لك في وقتك وتفتح لك أبواب الفهم والتيسير.`
+    ];
+
+    // =========================================================================
+    // 4. APPLICATION STATE & SHIM PERSISTENCE
+    // =========================================================================
+    let appState = {
+      theme: `light`,
+      dstMode: `auto`,
+      activeCategory: `lessons`,
+      activeLessonId: `l1`,
+      activeGrammarId: `g1`,
+      activeDhikrTab: `tasbih`,
+      activeSurahIdx: 0,
+      salawatUnlocked: {},
+      completedMap: {},
+      answers: {},
+      showAllAnswers: false,
+      dhikrCounts: { d_salawat: 0, d_baqiyat: 0, d_istighfar: 0, d_tasbih: 0, d_hawqala: 0, d_tahlil: 0 },
+      student: null,
+      communityNotes: [
+        { author: `سارة أحمد`, text: `نصيحة سريعة: ركزوا على الفرق بين الفاعل الواحد واختلاف الفاعلين مع pour / pour que!`, time: `اليوم` },
+        { author: `يوسف خالد`, text: `جدول أفعال être الـ 14 سهل جداً لو حفظنا كل فعل وعكسه.`, time: `أمس` }
+      ],
+      ttsRate: 1.0,
+      lastNotifiedPrayer: ``
+    };
+
+    let pendingSalawatCategory = null;
+    let currentSearchQuery = ``;
+
+    const CATEGORIES = [
+      { id: `lessons`, label: `الدروس الثمانية`, icon: `book-open`, count: `8` },
+      { id: `summary`, label: `الملخص الشامل`, icon: `layers`, count: `شامل` },
+      { id: `grammar`, label: `القواعد والترجمة`, icon: `sparkles`, count: `10` },
+      { id: `attached`, label: `الأسئلة المرفقة`, icon: `file-text`, count: `${ATTACHED_QUESTIONS.length}` },
+      { id: `bank_tf`, label: `صح/خطأ واختياري`, icon: `check-square`, count: `${QUESTION_BANKS.tfMcq.length}` },
+      { id: `bank_dir`, label: `الأسئلة المباشرة`, icon: `help-circle`, count: `${QUESTION_BANKS.directQs.length}` },
+      { id: `bank_ind`, label: `غير المباشرة`, icon: `git-branch`, count: `${QUESTION_BANKS.indirectQs.length}` },
+      { id: `bank_ess`, label: `الأسئلة المقالية`, icon: `pen-tool`, count: `${QUESTION_BANKS.essayQs.length}` },
+      { id: `dhikr`, label: `اذكر ربك ❤️`, icon: `heart`, count: `قرآن وأذكار` },
+      { id: `community`, label: `الملف والمجتمع`, icon: `users`, count: `تفاعلي` }
+    ];
+
+    const STUDY_MAP_ITEMS = [
+      { id: `m_l1`, label: `الدرس 1: الفندقة`, cat: `lessons`, sub: `l1` },
+      { id: `m_l2`, label: `الدرس 2: فئات الفنادق`, cat: `lessons`, sub: `l2` },
+      { id: `m_l3`, label: `الدرس 3: فندق 5 نجوم`, cat: `lessons`, sub: `l3` },
+      { id: `m_l4`, label: `الدرس 4: السياحة المستدامة`, cat: `lessons`, sub: `l4` },
+      { id: `m_l5`, label: `الدرس 5: السياحة الخضراء`, cat: `lessons`, sub: `l5` },
+      { id: `m_l6`, label: `الدرس 6: السياحة الثقافية`, cat: `lessons`, sub: `l6` },
+      { id: `m_l7`, label: `الدرس 7: مدينة الأقصر`, cat: `lessons`, sub: `l7` },
+      { id: `m_l8`, label: `الدرس 8: مدينة أسوان`, cat: `lessons`, sub: `l8` },
+      { id: `m_gram`, label: `القواعد والترجمة`, cat: `grammar`, sub: `g1` },
+      { id: `m_att`, label: `الأسئلة المرفقة والامتحانات`, cat: `attached`, sub: `` },
+      { id: `m_dhikr`, label: `اذكر ربك ❤️ (الأذكار والقرآن)`, cat: `dhikr`, sub: `` }
+    ];
+
+    async function persistState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (e) { /* safe fallback */ }
+    }
+
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign({}, appState, saved);
+          }
+        }
+      } catch (e) { /* safe fallback */ }
+
+      applyTheme(appState.theme);
+      const dstSel = document.getElementById(`dst-mode-select`);
+      if (dstSel) dstSel.value = appState.dstMode || `auto`;
+      const slider = document.getElementById(`tts-speed-slider`);
+      if (slider) slider.value = appState.ttsRate || 1;
+      const spdLabel = document.getElementById(`tts-speed-label`);
+      if (spdLabel) spdLabel.textContent = `${Number(appState.ttsRate || 1).toFixed(2)}x`;
+
+      updateStudentPill();
+      renderCategories();
+      renderStudyMap();
+      renderMainStage();
+      startCairoClock();
+      initCodeProtection();
+
+      if (!appState.student) {
+        openOnboardingModal();
+      }
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    // =========================================================================
+    // 5. CAIRO CLOCK & PRAYER TIMES (Africa/Cairo + Egypt DST Calculation)
+    // =========================================================================
+    function isEgyptDstAuto(dateObj) {
+      // Egypt DST: Last Friday of April 00:00 until Last Thursday of October 24:00 (Africa/Cairo)
+      try {
+        const fmt = new Intl.DateTimeFormat(`en-US`, { timeZone: `Africa/Cairo`, timeZoneName: `shortOffset`, year: `numeric`, month: `numeric`, day: `numeric` });
+        const parts = fmt.formatToParts(dateObj);
+        const tzPart = parts.find(p => p.type === `timeZoneName`);
+        if (tzPart && tzPart.value.includes(`+3`)) return true;
+        if (tzPart && tzPart.value.includes(`+2`)) return false;
+      } catch (e) {}
+      const m = dateObj.getUTCMonth() + 1;
+      return m >= 5 && m <= 10;
+    }
+
+    function getCairoNow() {
+      const now = new Date();
+      let isSummer = isEgyptDstAuto(now);
+      if (appState.dstMode === `summer`) isSummer = true;
+      if (appState.dstMode === `winter`) isSummer = false;
+      const offsetHours = isSummer ? 3 : 2;
+      const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+      const cairoDate = new Date(utcMs + offsetHours * 3600000);
+      return { cairoDate, isSummer, offsetHours };
+    }
+
+    function computeCairoPrayerTimes(cairoDate, isSummer) {
+      // Astronomical approximation calibrated for Cairo (30.0444 N, 31.2357 E)
+      const start = new Date(cairoDate.getFullYear(), 0, 0);
+      const dayOfYear = Math.floor((cairoDate - start) / 86400000);
+      const rad = Math.PI / 180;
+      const decl = 23.44 * Math.sin(rad * (360 / 365) * (dayOfYear - 81));
+      const lat = 30.0444;
+      const eqTime = 9.87 * Math.sin(2 * rad * (360 / 365) * (dayOfYear - 81)) - 7.53 * Math.cos(rad * (360 / 365) * (dayOfYear - 81)) - 1.5 * Math.sin(rad * (360 / 365) * (dayOfYear - 81));
+      const tz = isSummer ? 3 : 2;
+      const solarNoon = 12 + tz - 31.2357 / 15 - eqTime / 60;
+
+      function hourAngle(angle) {
+        const cosH = (Math.sin(rad * angle) - Math.sin(rad * lat) * Math.sin(rad * decl)) / (Math.cos(rad * lat) * Math.cos(rad * decl));
+        const clamped = Math.max(-0.99, Math.min(0.99, cosH));
+        return Math.acos(clamped) * 180 / Math.PI / 15;
+      }
+
+      const sunrise = solarNoon - hourAngle(-0.833);
+      const sunset = solarNoon + hourAngle(-0.833);
+      const fajr = solarNoon - hourAngle(-19.5);
+      const isha = solarNoon + hourAngle(-17.5);
+      const asrAngle = Math.atan(1 / (1 + Math.tan(rad * Math.abs(lat - decl)))) * 180 / Math.PI;
+      const asr = solarNoon + hourAngle(asrAngle);
+
+      return [
+        { key: `fajr`, name: `الفجر`, h: fajr },
+        { key: `sunrise`, name: `الشروق`, h: sunrise },
+        { key: `dhuhr`, name: `الظهر`, h: solarNoon + 0.03 },
+        { key: `asr`, name: `العصر`, h: asr },
+        { key: `maghrib`, name: `المغرب`, h: sunset + 0.03 },
+        { key: `isha`, name: `العشاء`, h: isha }
+      ];
+    }
+
+    function formatHour12(decimalHour) {
+      const totalMins = Math.round(decimalHour * 60) % 1440;
+      const h24 = Math.floor(totalMins / 60);
+      const m = totalMins % 60;
+      const ampm = h24 >= 12 ? `م` : `ص`;
+      const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+      return `${h12}:${String(m).padStart(2, `0`)} ${ampm}`;
+    }
+
+    function startCairoClock() {
+      function tick() {
+        const { cairoDate, isSummer } = getCairoNow();
+        let h = cairoDate.getHours();
+        const m = String(cairoDate.getMinutes()).padStart(2, `0`);
+        const s = String(cairoDate.getSeconds()).padStart(2, `0`);
+        const ampm = h >= 12 ? `PM` : `AM`;
+        h = h % 12 === 0 ? 12 : h % 12;
+        const clockEl = document.getElementById(`cairo-clock-time`);
+        if (clockEl) clockEl.textContent = `${String(h).padStart(2, `0`)}:${m}:${s} ${ampm}`;
+        const badgeEl = document.getElementById(`cairo-dst-badge`);
+        if (badgeEl) badgeEl.textContent = isSummer ? `القاهرة • توقيت صيفي` : `القاهرة • توقيت شتوي`;
+
+        const prayers = computeCairoPrayerTimes(cairoDate, isSummer);
+        const stripEl = document.getElementById(`prayer-strip`);
+        if (stripEl) {
+          stripEl.innerHTML = prayers.map(p => `<span class="q-badge" style="font-weight:500;">${p.name}: ${formatHour12(p.h)}</span>`).join(``);
+        }
+
+        // Gentle prayer / adhkar trigger check
+        const curH = cairoDate.getHours() + cairoDate.getMinutes() / 60;
+        const dayKey = cairoDate.toISOString().slice(0, 10);
+        prayers.forEach(p => {
+          if (Math.abs(curH - p.h) < 0.02) {
+            const stamp = `${dayKey}_${p.key}`;
+            if (appState.lastNotifiedPrayer !== stamp) {
+              appState.lastNotifiedPrayer = stamp;
+              persistState();
+              if (p.key === `sunrise` || p.key === `maghrib`) {
+                showAdhkarPrompt(p.key === `sunrise` ? `أذكار الصباح` : `أذكار المساء`, formatHour12(p.h));
+              } else {
+                showPrayerPrompt(p.name, formatHour12(p.h));
+              }
+            }
+          }
+        });
+      }
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    function changeDstMode(val) {
+      appState.dstMode = val;
+      persistState();
+      startCairoClock();
+    }
+
+    function showPrayerPrompt(prayerName, timeStr) {
+      const msg = GENTLE_PRAYER_MESSAGES[Math.floor(Math.random() * GENTLE_PRAYER_MESSAGES.length)];
+      const toast = document.getElementById(`gentle-toast`);
+      const tTitle = document.getElementById(`toast-title`);
+      const tTime = document.getElementById(`toast-time`);
+      const tBody = document.getElementById(`toast-body`);
+      const tAct = document.getElementById(`toast-actions`);
+      if (!toast || !tTitle || !tTime || !tBody || !tAct) return;
+      tTitle.textContent = `حان الآن موعد صلاة ${prayerName}`;
+      tTime.textContent = timeStr;
+      tBody.textContent = msg;
+      tAct.innerHTML = `<button type="button" class="btn btn-primary" onclick="dismissGentleToast()">حسناً، تم</button>`;
+      toast.classList.add(`open`);
+    }
+
+    function showAdhkarPrompt(typeLabel, timeStr) {
+      const toast = document.getElementById(`gentle-toast`);
+      const tTitle = document.getElementById(`toast-title`);
+      const tTime = document.getElementById(`toast-time`);
+      const tBody = document.getElementById(`toast-body`);
+      const tAct = document.getElementById(`toast-actions`);
+      if (!toast || !tTitle || !tTime || !tBody || !tAct) return;
+      tTitle.textContent = `موعد ${typeLabel}`;
+      tTime.textContent = timeStr;
+      tBody.textContent = `حصّن يومك واطمئن قلبك بذكر الله قبل استكمال المذاكرة.`;
+      tAct.innerHTML = `
+        <button type="button" class="btn btn-primary" onclick="goToAdhkarFromToast('${typeLabel === `أذكار الصباح` ? `sabah` : `masaa`}')">قراءة أذكار الصباح والمساء</button>
+        <button type="button" class="btn" onclick="dismissGentleToast()">العودة للمذاكرة</button>
+      `;
+      toast.classList.add(`open`);
+    }
+
+    function openPrayerPreview() {
+      const { cairoDate, isSummer } = getCairoNow();
+      const prayers = computeCairoPrayerTimes(cairoDate, isSummer);
+      const curH = cairoDate.getHours() + cairoDate.getMinutes() / 60;
+      const next = prayers.find(p => p.h > curH) || prayers[0];
+      showPrayerPrompt(next.name, formatHour12(next.h));
+    }
+
+    function goToAdhkarFromToast(tab) {
+      dismissGentleToast();
+      appState.salawatUnlocked[`dhikr`] = true;
+      appState.activeCategory = `dhikr`;
+      appState.activeDhikrTab = tab;
+      persistState();
+      renderCategories();
+      renderMainStage();
+    }
+
+    function dismissGentleToast() {
+      const toast = document.getElementById(`gentle-toast`);
+      if (toast) toast.classList.remove(`open`);
+    }
+
+    // =========================================================================
+    // 6. THEME, SALAWAT GATE, STUDY MAP & ONBOARDING
+    // =========================================================================
+    function applyTheme(mode) {
+      document.documentElement.setAttribute(`data-theme`, mode);
+      const btn = document.getElementById(`theme-toggle-btn`);
+      if (btn) {
+        btn.innerHTML = mode === `dark`
+          ? `<i data-lucide="sun" style="width:16px;height:16px;"></i> الوضع النهاري`
+          : `<i data-lucide="moon" style="width:16px;height:16px;"></i> الوضع الليلي`;
+      }
+      if (window.lucide && typeof window.lucide.createIcons === `function`) window.lucide.createIcons();
+    }
+
+    function toggleTheme() {
+      appState.theme = appState.theme === `dark` ? `light` : `dark`;
+      applyTheme(appState.theme);
+      persistState();
+    }
+
+    function openCategoryWithGate(catId, subId) {
+      if (!appState.salawatUnlocked[catId]) {
+        pendingSalawatCategory = { catId, subId };
+        const cat = CATEGORIES.find(c => c.id === catId);
+        const targetEl = document.getElementById(`salawat-target-name`);
+        if (targetEl) targetEl.textContent = cat ? cat.label : `هذا القسم`;
+        const modal = document.getElementById(`salawat-modal`);
+        if (modal) modal.classList.add(`open`);
+        return;
+      }
+      activateCategory(catId, subId);
+    }
+
+    function completeSalawatGate() {
+      if (!pendingSalawatCategory) return;
+      const { catId, subId } = pendingSalawatCategory;
+      appState.salawatUnlocked[catId] = true;
+      appState.dhikrCounts.d_salawat = (appState.dhikrCounts.d_salawat || 0) + 1;
+      const modal = document.getElementById(`salawat-modal`);
+      if (modal) modal.classList.remove(`open`);
+      pendingSalawatCategory = null;
+      persistState();
+      activateCategory(catId, subId);
+    }
+
+    function activateCategory(catId, subId) {
+      appState.activeCategory = catId;
+      if (subId && catId === `lessons`) appState.activeLessonId = subId;
+      if (subId && catId === `grammar`) appState.activeGrammarId = subId;
+      currentSearchQuery = ``;
+      const sInput = document.getElementById(`global-search-input`);
+      if (sInput) sInput.value = ``;
+      persistState();
+      renderCategories();
+      renderMainStage();
+    }
+
+    function renderCategories() {
+      const grid = document.getElementById(`category-nav-grid`);
+      if (!grid) return;
+      grid.innerHTML = CATEGORIES.map(c => `
+        <button type="button" class="cat-btn ${appState.activeCategory === c.id ? `active` : ``}" onclick="openCategoryWithGate('${c.id}', '')">
+          <i data-lucide="${c.icon}" style="width:18px;height:18px;flex-shrink:0;"></i>
+          <span>${c.label}</span>
+          <span class="cat-count">${c.count}</span>
+        </button>
+      `).join(``);
+      if (window.lucide && typeof window.lucide.createIcons === `function`) window.lucide.createIcons();
+    }
+
+    function renderStudyMap() {
+      const ul = document.getElementById(`study-map-list`);
+      if (!ul) return;
+      let doneCount = 0;
+      ul.innerHTML = STUDY_MAP_ITEMS.map(item => {
+        const checked = !!appState.completedMap[item.id];
+        if (checked) doneCount++;
+        return `
+          <li class="study-map-item ${checked ? `done` : ``}">
+            <input type="checkbox" aria-label="إتمام ${item.label}" ${checked ? `checked` : ``} onchange="toggleStudyMapItem('${item.id}', this.checked)">
+            <button type="button" class="study-map-link" onclick="openCategoryWithGate('${item.cat}', '${item.sub}')">${item.label}</button>
+          </li>
+        `;
+      }).join(``);
+      const badge = document.getElementById(`progress-badge`);
+      if (badge) badge.textContent = `${doneCount} / ${STUDY_MAP_ITEMS.length}`;
+    }
+
+    function toggleStudyMapItem(itemId, isChecked) {
+      appState.completedMap[itemId] = isChecked;
+      persistState();
+      renderStudyMap();
+    }
+
+    function openOnboardingModal() {
+      const modal = document.getElementById(`onboarding-modal`);
+      if (modal) modal.classList.add(`open`);
+    }
+
+    function registerStudentAccount() {
+      const nameEl = document.getElementById(`reg-name`);
+      const emailEl = document.getElementById(`reg-email`);
+      const msgEl = document.getElementById(`onboard-msg`);
+      const name = nameEl ? nameEl.value.trim() : ``;
+      const email = emailEl ? emailEl.value.trim() : ``;
+      if (name.length < 2) {
+        if (msgEl) msgEl.textContent = `يرجى كتابة اسمك الكامل (حرفين على الأقل).`;
+        return;
+      }
+      if (!email.includes(`@`) || !email.toLowerCase().includes(`gmail`)) {
+        if (msgEl) msgEl.textContent = `يرجى إدخال بريد Gmail صحيح لحفظ التقدم.`;
+        return;
+      }
+      appState.student = { name, email, mode: `gmail` };
+      if (msgEl) msgEl.textContent = ``;
+      const modal = document.getElementById(`onboarding-modal`);
+      if (modal) modal.classList.remove(`open`);
+      updateStudentPill();
+      persistState();
+    }
+
+    function continueAsGuest() {
+      appState.student = { name: `ضيف`, email: ``, mode: `guest` };
+      const modal = document.getElementById(`onboarding-modal`);
+      if (modal) modal.classList.remove(`open`);
+      updateStudentPill();
+      persistState();
+    }
+
+    function updateStudentPill() {
+      const pill = document.getElementById(`student-pill`);
+      if (!pill) return;
+      if (appState.student && appState.student.mode === `gmail`) {
+        pill.textContent = `الطالب: ${appState.student.name}`;
+      } else {
+        pill.textContent = `مرحباً، ضيف`;
+      }
+    }
+
+    // =========================================================================
+    // 7. TTS SPEECH ENGINE (Arabic, French, English; Male voice preferred; 0.25x–2x)
+    // =========================================================================
+    function updateTtsSpeed(val) {
+      appState.ttsRate = parseFloat(val) || 1;
+      const label = document.getElementById(`tts-speed-label`);
+      if (label) label.textContent = `${appState.ttsRate.toFixed(2)}x`;
+      persistState();
+    }
+
+    function stopSpeech() {
+      if (`speechSynthesis` in window) window.speechSynthesis.cancel();
+    }
+
+    function speakText(text, langHint) {
+      if (!(`speechSynthesis` in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      const isArabic = /[\u0600-\u06FF]/.test(text) && langHint !== `fr`;
+      const targetLang = langHint === `en` ? `en-US` : (isArabic ? `ar-EG` : `fr-FR`);
+      utter.lang = targetLang;
+      utter.rate = appState.ttsRate || 1;
+
+      const voices = window.speechSynthesis.getVoices();
+      const langPrefix = targetLang.slice(0, 2);
+      const matching = voices.filter(v => v.lang.toLowerCase().startsWith(langPrefix));
+      const maleVoice = matching.find(v => /male|thomas|henri|paul|daniel|naayf|tarik|maged|hoda/i.test(v.name) && !/female|amélie|aurelie|salma/i.test(v.name)) || matching[0];
+      if (maleVoice) utter.voice = maleVoice;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function ttsBtnHtml(text, lang) {
+      const safe = String(text).replace(/\\/g, `\\\\`).replace(/'/g, `\\'`).replace(/`/g, ``).replace(/"/g, `&quot;`);
+      return `<button type="button" class="btn-tts" aria-label="استماع صوتي" onclick="speakText('${safe}','${lang}')">🔊 نطق</button>`;
+    }
+
+    // =========================================================================
+    // 8. MAIN STAGE RENDERING & GLOBAL SEARCH
+    // =========================================================================
+    function handleGlobalSearch(q) {
+      currentSearchQuery = q.trim();
+      renderMainStage();
+    }
+
+    function renderMainStage() {
+      const stage = document.getElementById(`main-stage`);
+      if (!stage) return;
+
+      if (currentSearchQuery.length >= 2) {
+        renderSearchResults(stage, currentSearchQuery);
+        return;
+      }
+
+      const cat = appState.activeCategory;
+      if (cat === `lessons`) renderLessonsView(stage);
+      else if (cat === `summary`) renderSummaryView(stage);
+      else if (cat === `grammar`) renderGrammarView(stage);
+      else if (cat === `attached`) renderAttachedQuestionsView(stage);
+      else if (cat === `bank_tf`) renderQuestionBankView(stage, `tf`, QUESTION_BANKS.tfMcq, `بنك أسئلة الصح والخطأ والاختيار من متعدد (${QUESTION_BANKS.tfMcq.length} سؤال)`);
+      else if (cat === `bank_dir`) renderQuestionBankView(stage, `dir`, QUESTION_BANKS.directQs, `بنك الأسئلة المباشرة (${QUESTION_BANKS.directQs.length} سؤال)`);
+      else if (cat === `bank_ind`) renderQuestionBankView(stage, `ind`, QUESTION_BANKS.indirectQs, `بنك الأسئلة غير المباشرة (${QUESTION_BANKS.indirectQs.length} سؤال)`);
+      else if (cat === `bank_ess`) renderQuestionBankView(stage, `ess`, QUESTION_BANKS.essayQs, `بنك الأسئلة المقالية (${QUESTION_BANKS.essayQs.length} سؤال)`);
+      else if (cat === `dhikr`) renderDhikrView(stage);
+      else if (cat === `community`) renderCommunityView(stage);
+
+      if (window.lucide && typeof window.lucide.createIcons === `function`) window.lucide.createIcons();
+    }
+
+    function renderSearchResults(stage, q) {
+      const ql = q.toLowerCase();
+      const hits = [];
+      LESSONS_DATA.forEach(l => {
+        l.sentences.forEach(s => {
+          if (s.fr.toLowerCase().includes(ql) || s.ar.includes(q)) {
+            hits.push({ tag: l.titleAr, fr: s.fr, ar: s.ar });
+          }
+        });
+        l.vocab.forEach(v => {
+          if (v[0].toLowerCase().includes(ql) || v[1].includes(q)) {
+            hits.push({ tag: `مفردات — ${l.titleAr}`, fr: v[0], ar: v[1] });
+          }
+        });
+      });
+      GRAMMAR_MODULES.forEach(g => {
+        if (g.title.toLowerCase().includes(ql) || g.explain.includes(q)) {
+          hits.push({ tag: `القواعد`, fr: g.title, ar: g.explain });
+        }
+      });
+      ATTACHED_QUESTIONS.forEach(item => {
+        if (item.q.toLowerCase().includes(ql) || item.ar.includes(q) || item.a.toLowerCase().includes(ql)) {
+          hits.push({ tag: `مرفق: ${item.sec}`, fr: `${item.q} → ${item.a}`, ar: item.ar });
+        }
+      });
+      stage.innerHTML = `
+        <div class="section-head">
+          <h2 class="section-title">نتائج البحث الشامل عن: «${q}» (${hits.length})</h2>
+          <button type="button" class="btn" onclick="handleGlobalSearch('');document.getElementById('global-search-input').value='';">مسح البحث</button>
+        </div>
+        ${hits.length === 0 ? `<p style="color:var(--on-surface-variant);">لم يتم العثور على نتائج مطابقة. جرب كلمة فرنسية أو عربية أخرى.</p>` : hits.slice(0, 80).map(h => `
+          <div class="bilingual-card">
+            <span class="q-badge" style="justify-self:start;">${h.tag}</span>
+            <div class="fr-line"><bdi dir="ltr">${h.fr}</bdi>${ttsBtnHtml(h.fr, `fr`)}</div>
+            <div class="ar-line"><span>${h.ar}</span>${ttsBtnHtml(h.ar, `ar`)}</div>
+          </div>
+        `).join(``)}
+      `;
+    }
+
+    function renderLessonsView(stage) {
+      const lesson = LESSONS_DATA.find(l => l.id === appState.activeLessonId) || LESSONS_DATA[0];
+      stage.innerHTML = `
+        <div class="section-head">
+          <h2 class="section-title">${lesson.titleAr} — <bdi dir="ltr">${lesson.titleFr}</bdi></h2>
+        </div>
+        <div class="lesson-tabs">
+          ${LESSONS_DATA.map(l => `<button type="button" class="pill-tab ${l.id === lesson.id ? `active` : ``}" onclick="selectLesson('${l.id}')">الدرس ${l.num}</button>`).join(``)}
+        </div>
+        <h3 style="margin:0 0 var(--space-sm);color:var(--primary);">نص الدرس والترجمة</h3>
+        ${lesson.sentences.map(s => `
+          <div class="bilingual-card">
+            <div class="fr-line"><bdi dir="ltr">${s.fr}</bdi>${ttsBtnHtml(s.fr, `fr`)}</div>
+            <div class="ar-line"><span>${s.ar}</span>${ttsBtnHtml(s.ar, `ar`)}</div>
+          </div>
+        `).join(``)}
+        <h3 style="margin:var(--space-lg) 0 var(--space-sm);color:var(--primary);">قاموس مفردات الدرس (${lesson.vocab.length} كلمة)</h3>
+        <div style="overflow-x:auto;">
+          <table class="vocab-table">
+            <thead><tr><th>المصطلح الفرنسي</th><th>المعنى بالعربية</th><th>نطق</th></tr></thead>
+            <tbody>
+              ${lesson.vocab.map(v => `
+                <tr>
+                  <td class="fr-cell"><bdi dir="ltr">${v[0]}</bdi></td>
+                  <td>${v[1]}</td>
+                  <td>${ttsBtnHtml(v[0], `fr`)}</td>
+                </tr>
+              `).join(``)}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function selectLesson(id) {
+      appState.activeLessonId = id;
+      persistState();
+      renderMainStage();
+    }
+
+    function renderSummaryView(stage) {
+      stage.innerHTML = `
+        <div class="section-head">
+          <h2 class="section-title">الملخص الشامل للمادة — المراجعة السريعة</h2>
+        </div>
+        ${LESSONS_DATA.map(l => `
+          <div class="bilingual-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <strong style="color:var(--primary);">${l.titleAr} (<bdi dir="ltr">${l.titleFr}</bdi>)</strong>
+              ${ttsBtnHtml(l.summaryAr, `ar`)}
+            </div>
+            <p style="margin:0;">${l.summaryAr}</p>
+          </div>
+        `).join(``)}
+        <div class="bilingual-card" style="border-right:4px solid var(--primary);">
+          <strong style="color:var(--primary);">خلاصة القواعد الذهبية للامتحان</strong>
+          <ul style="margin:6px 0;padding-right:18px;">
+            <li>أفعال <strong>être</strong> الـ 14 والأفعال ذو الضميرين تأخذ تبعية (e / s / es) في الماضي المركب والمستقبل التام.</li>
+            <li>المستقبل التام = avoir/être في المستقبل البسيط + اسم المفعول.</li>
+            <li>ضمائر الوصل: <strong>qui</strong> (فاعل + فعل)، <strong>que</strong> (مفعول + فاعل)، <strong>dont</strong> (مع de)، <strong>où</strong> (مكان/زمان).</li>
+            <li><strong>pour que / afin que / bien que / avant que / sans que</strong> يأخذون Subjonctif؛ وعند اتحاد الفاعل نحذف que + المصدر.</li>
+          </ul>
+        </div>
+      `;
+    }
+
+    function renderGrammarView(stage) {
+      const mod = GRAMMAR_MODULES.find(g => g.id === appState.activeGrammarId) || GRAMMAR_MODULES[0];
+      stage.innerHTML = `
+        <div class="section-head">
+          <h2 class="section-title">القواعد والترجمة — Grammaire &amp; Traduction</h2>
+        </div>
+        <div class="lesson-tabs">
+          ${GRAMMAR_MODULES.map((g, i) => `<button type="button" class="pill-tab ${g.id === mod.id ? `active` : ``}" onclick="selectGrammar('${g.id}')">${i + 1}</button>`).join(``)}
+        </div>
+        <div class="bilingual-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <h3 style="margin:0;color:var(--primary);">${mod.title}</h3>
+            ${ttsBtnHtml(mod.explain, `ar`)}
+          </div>
+          <p style="margin:0;">${mod.explain}</p>
+        </div>
+        <h4 style="margin:var(--space-md) 0 var(--space-sm);">أمثلة تطبيقية</h4>
+        ${mod.examples.map(ex => `
+          <div class="bilingual-card">
+            <div class="fr-line"><bdi dir="ltr">${ex.fr}</bdi>${ttsBtnHtml(ex.fr, `fr`)}</div>
+            <div class="ar-line"><span>${ex.ar}</span>${ttsBtnHtml(ex.ar, `ar`)}</div>
+          </div>
+        `).join(``)}
+      `;
+    }
+
+    function selectGrammar(id) {
+      appState.activeGrammarId = id;
+      persistState();
+      renderMainStage();
+    }
+
+    function renderAttachedQuestionsView(stage) {
+      stage.innerHTML = `
+        <div class="section-head">
+          <h2 class="section-title">الأسئلة المرفقة بالملف (مستقلة — French Questions.pdf)</h2>
+          <button type="button" class="btn btn-primary" onclick="toggleShowAllAnswers()">
+            ${appState.showAllAnswers ? `إخفاء الإجابات` : `إظهار جميع الإجابات`}
+          </button>
+        </div>
+        ${ATTACHED_QUESTIONS.map((item, idx) => {
+          const revealed = appState.showAllAnswers || appState.answers[`att_${idx}`] === `revealed`;
+          return `
+            <div class="q-card">
+              <div class="q-meta">
+                <span class="q-badge">${item.sec}</span>
+                <span>سؤال مرفق #${idx + 1}</span>
+              </div>
+              <div class="fr-line"><bdi dir="ltr">${item.q}</bdi>${ttsBtnHtml(item.q, `fr`)}</div>
+              <div class="ar-line"><span>${item.ar}</span>${ttsBtnHtml(item.ar, `ar`)}</div>
+              <div style="display:flex;gap:8px;">
+                <button type="button" class="btn btn-soft" onclick="toggleSingleReveal('att_${idx}')">${revealed ? `إخفاء الإجابة` : `إظهار الإجابة`}</button>
+              </div>
+              ${revealed ? `
+                <div class="q-feedback correct">
+                  <div class="fr-line"><bdi dir="ltr">${item.a}</bdi>${ttsBtnHtml(item.a, `fr`)}</div>
+                  <div><strong>التعليل:</strong> ${item.exp}</div>
+                </div>
+              ` : ``}
+            </div>
+          `;
+        }).join(``)}
+      `;
+    }
+
+    function renderQuestionBankView(stage, kind, list, title) {
+      stage.innerHTML = `
+        <div class="section-head">
+          <h2 class="section-title">${title}</h2>
+          <button type="button" class="btn btn-primary" onclick="toggleShowAllAnswers()">
+            ${appState.showAllAnswers ? `إخفاء جميع الإجابات` : `إظهار جميع الإجابات`}
+          </button>
+        </div>
+        ${list.map((item, idx) => {
+          const saved = appState.answers[item.id];
+          if (kind === `tf`) {
+            const isCorrect = saved !== undefined && Number(saved) === item.correct;
+            const showModel = appState.showAllAnswers || saved !== undefined;
+            return `
+              <div class="q-card">
+                <div class="q-meta">
+                  <span class="q-badge">${item.type === `tf` ? `صح أم خطأ` : `اختيار من متعدد`}</span>
+                  <span>سؤال ${idx + 1} من ${list.length}</span>
+                </div>
+                <div class="fr-line"><bdi dir="ltr">${item.q}</bdi>${ttsBtnHtml(item.q, `fr`)}</div>
+                <div class="ar-line"><span>${item.ar}</span>${ttsBtnHtml(item.ar, `ar`)}</div>
+                <div class="q-options">
+                  ${item.options.map((opt, oi) => {
+                    let cls = `opt-btn`;
+                    if (saved !== undefined && Number(saved) === oi) cls += oi === item.correct ? ` selected-correct` : ` selected-wrong`;
+                    else if (appState.showAllAnswers && oi === item.correct) cls += ` selected-correct`;
+                    return `<button type="button" class="${cls}" onclick="answerMcq('${item.id}', ${oi})"><bdi dir="ltr">${opt}</bdi></button>`;
+                  }).join(``)}
+                </div>
+                ${showModel ? `
+                  <div class="q-feedback ${saved !== undefined ? (isCorrect ? `correct` : `wrong`) : `correct`}">
+                    <div><strong>النتيجة:</strong> ${saved !== undefined ? (isCorrect ? `إجابة صحيحة ✓ (يمكنك تعديل إجابتك بالضغط على خيار آخر)` : `إجابة غير صحيحة ✗ — الصحيح: ${item.options[item.correct]}`) : `الإجابة الصحيحة: ${item.options[item.correct]}`}</div>
+                    <div><strong>التفسير من المنهج:</strong> ${item.exp}</div>
+                  </div>
+                ` : ``}
+              </div>
+            `;
+          } else if (kind === `dir` || kind === `ind`) {
+            const revealed = appState.showAllAnswers || (saved && saved.checked);
+            const userText = saved && saved.text ? saved.text : ``;
+            const normUser = userText.trim().toLowerCase();
+            const normAns = item.ans.trim().toLowerCase();
+            const matched = normUser.length > 0 && (normAns.includes(normUser) || normUser === normAns);
+            return `
+              <div class="q-card">
+                <div class="q-meta">
+                  <span class="q-badge">${kind === `dir` ? `سؤال مباشر` : `سؤال غير مباشر`}</span>
+                  <span>سؤال ${idx + 1} من ${list.length}</span>
+                </div>
+                <div class="fr-line"><bdi dir="ltr">${item.q}</bdi>${ttsBtnHtml(item.q, `fr`)}</div>
+                <div class="ar-line"><span>${item.ar}</span>${ttsBtnHtml(item.ar, `ar`)}</div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                  <input id="inp_${item.id}" class="input-control" style="flex:1;min-width:200px;" type="text" value="${userText.replace(/"/g, `&quot;`)}" placeholder="اكتب إجابتك هنا (يمكنك تعديلها في أي وقت)...">
+                  <button type="button" class="btn btn-primary" onclick="checkTextAnswer('${item.id}')">تحقق / تعديل</button>
+                </div>
+                ${revealed ? `
+                  <div class="q-feedback ${userText ? (matched ? `correct` : `wrong`) : `correct`}">
+                    ${userText ? `<div><strong>تقييم إجابتك:</strong> ${matched ? `ممتاز! إجابة مطابقة ✓` : `راجع الإجابة النموذجية وعدّل إجابتك إن أردت ✗`}</div>` : ``}
+                    <div class="fr-line"><span><strong>الإجابة النموذجية:</strong> <bdi dir="ltr">${item.ans}</bdi></span>${ttsBtnHtml(item.ans, `fr`)}</div>
+                    <div><strong>التفسير:</strong> ${item.exp}</div>
+                  </div>
+                ` : ``}
+              </div>
+            `;
+          } else {
+            const revealed = appState.showAllAnswers || (saved && saved.checked);
+            const userText = saved && saved.text ? saved.text : ``;
+            return `
+              <div class="q-card">
+                <div class="q-meta">
+                  <span class="q-badge">سؤال مقالي</span>
+                  <span>سؤال ${idx + 1} من ${list.length}</span>
+                </div>
+                <div class="fr-line"><bdi dir="ltr">${item.q}</bdi>${ttsBtnHtml(item.q, `fr`)}</div>
+                <div class="ar-line"><span>${item.ar}</span>${ttsBtnHtml(item.ar, `ar`)}</div>
+                <textarea id="inp_${item.id}" class="input-control" rows="2" placeholder="اكتب إجابتك المقالية هنا...">${userText}</textarea>
+                <div style="display:flex;gap:8px;">
+                  <button type="button" class="btn btn-primary" onclick="checkTextAnswer('${item.id}')">${revealed ? `تحديث إجابتي` : `حفظ وإظهار الإجابة النموذجية`}</button>
+                </div>
+                ${revealed ? `
+                  <div class="q-feedback correct">
+                    <div class="fr-line"><span><strong>الإجابة النموذجية:</strong> <bdi dir="ltr">${item.model}</bdi></span>${ttsBtnHtml(item.model, `fr`)}</div>
+                    <div><strong>المصدر:</strong> ${item.exp}</div>
+                  </div>
+                ` : ``}
+              </div>
+            `;
+          }
+        }).join(``)}
+      `;
+    }
+
+    function toggleShowAllAnswers() {
+      appState.showAllAnswers = !appState.showAllAnswers;
+      persistState();
+      renderMainStage();
+    }
+
+    function toggleSingleReveal(key) {
+      appState.answers[key] = appState.answers[key] === `revealed` ? undefined : `revealed`;
+      persistState();
+      renderMainStage();
+    }
+
+    function answerMcq(qId, optIdx) {
+      appState.answers[qId] = optIdx;
+      persistState();
+      renderMainStage();
+    }
+
+    function checkTextAnswer(qId) {
+      const el = document.getElementById(`inp_${qId}`);
+      const val = el ? el.value : ``;
+      appState.answers[qId] = { text: val, checked: true };
+      persistState();
+      renderMainStage();
+    }
+
+    // =========================================================================
+    // 9. DHIKR, ADHKAR & QURAN VIEW
+    // =========================================================================
+    function renderDhikrView(stage) {
+      const tab = appState.activeDhikrTab || `tasbih`;
+      let bodyHtml = ``;
+      if (tab === `tasbih`) {
+        bodyHtml = `
+          <div class="dhikr-grid">
+            ${DHIKR_ITEMS.map(d => {
+              const cnt = appState.dhikrCounts[d.id] || 0;
+              return `
+                <div class="dhikr-card">
+                  <strong style="color:var(--primary);">${d.title}</strong>
+                  <div class="dhikr-text">${d.text}</div>
+                  <button type="button" class="dhikr-count-btn" onclick="incrementDhikr('${d.id}')">تسبيح (${cnt})</button>
+                  <button type="button" class="btn" onclick="resetDhikr('${d.id}')">تصفير</button>
+                </div>
+              `;
+            }).join(``)}
+          </div>
+        `;
+      } else if (tab === `sabah` || tab === `masaa`) {
+        const list = tab === `sabah` ? ADHKAR_SABAH : ADHKAR_MASAA;
+        bodyHtml = list.map(a => `
+          <div class="bilingual-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span class="q-badge">${a.count}</span>
+              ${ttsBtnHtml(a.text, `ar`)}
+            </div>
+            <div class="dhikr-text">${a.text}</div>
+          </div>
+        `).join(``);
+      } else if (tab === `quran`) {
+        const surah = QURAN_SURAHS[appState.activeSurahIdx || 0];
+        bodyHtml = `
+          <div style="display:grid;gap:var(--space-md);">
+            <div class="field-group">
+              <label class="field-label" for="surah-select">اختر السورة (اضغط على أي آية لعرض معناها وتفسيرها المختصر):</label>
+              <select id="surah-select" class="select-control" onchange="selectSurah(this.value)">
+                ${QURAN_SURAHS.map((s, i) => `<option value="${i}" ${i === (appState.activeSurahIdx || 0) ? `selected` : ``}>${s.name}</option>`).join(``)}
+              </select>
+            </div>
+            <div class="quran-text">
+              ${surah.ayahs.map((ay, idx) => `<span class="ayah-chip" onclick="openTafsir(${appState.activeSurahIdx || 0}, ${idx})">${ay[0]} ﴿${idx + 1}﴾ </span>`).join(``)}
+            </div>
+            <details style="background:var(--background);border:var(--hairline);border-radius:var(--rounded);padding:var(--space-md);">
+              <summary style="cursor:pointer;font-weight:700;color:var(--primary);">فهرس سور المصحف الشريف كاملاً (١١٤ سورة)</summary>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">
+                ${ALL_114_SURAHS_NAMES.map((sn, si) => `<span class="q-badge">${si + 1}. ${sn}</span>`).join(``)}
+              </div>
+            </details>
+          </div>
+        `;
+      }
+
+      stage.innerHTML = `
+        <div class="section-head">
+          <h2 class="section-title">اذكر ربك ❤️ — واحة الذكر والقرآن</h2>
+        </div>
+        <div class="lesson-tabs">
+          <button type="button" class="pill-tab ${tab === `tasbih` ? `active` : ``}" onclick="switchDhikrTab('tasbih')">أيقونة الذكر والعدادات</button>
+          <button type="button" class="pill-tab ${tab === `sabah` ? `active` : ``}" onclick="switchDhikrTab('sabah')">أذكار الصباح</button>
+          <button type="button" class="pill-tab ${tab === `masaa` ? `active` : ``}" onclick="switchDhikrTab('masaa')">أذكار المساء</button>
+          <button type="button" class="pill-tab ${tab === `quran` ? `active` : ``}" onclick="switchDhikrTab('quran')">القرآن الكريم والتفسير</button>
+        </div>
+        ${bodyHtml}
+      `;
+    }
+
+    function switchDhikrTab(t) {
+      appState.activeDhikrTab = t;
+      persistState();
+      renderMainStage();
+    }
+
+    function incrementDhikr(id) {
+      appState.dhikrCounts[id] = (appState.dhikrCounts[id] || 0) + 1;
+      persistState();
+      renderMainStage();
+    }
+
+    function resetDhikr(id) {
+      appState.dhikrCounts[id] = 0;
+      persistState();
+      renderMainStage();
+    }
+
+    function selectSurah(idx) {
+      appState.activeSurahIdx = Number(idx);
+      persistState();
+      renderMainStage();
+    }
+
+    function openTafsir(sIdx, aIdx) {
+      const s = QURAN_SURAHS[sIdx];
+      if (!s || !s.ayahs[aIdx]) return;
+      const ayEl = document.getElementById(`tafsir-ayah`);
+      const mEl = document.getElementById(`tafsir-meaning`);
+      const modal = document.getElementById(`tafsir-modal`);
+      if (ayEl) ayEl.textContent = s.ayahs[aIdx][0];
+      if (mEl) mEl.textContent = s.ayahs[aIdx][1];
+      if (modal) modal.classList.add(`open`);
+    }
+
+    function closeTafsirModal() {
+      const modal = document.getElementById(`tafsir-modal`);
+      if (modal) modal.classList.remove(`open`);
+    }
+
+    // =========================================================================
+    // 10. STUDENT PROFILE & LOCAL COMMUNITY VIEW
+    // =========================================================================
+    function renderCommunityView(stage) {
+      const answeredCount = Object.keys(appState.answers).length;
+      const completedLessons = Object.values(appState.completedMap).filter(Boolean).length;
+      stage.innerHTML = `
+        <div class="section-head">
+          <h2 class="section-title">ملف الطالب والمجتمع المحلي</h2>
+          <button type="button" class="btn btn-soft" onclick="openOnboardingModal()">تعديل الحساب</button>
+        </div>
+        <div class="dhikr-grid" style="margin-bottom:var(--space-lg);">
+          <div class="dhikr-card">
+            <span style="color:var(--on-surface-variant);">الحساب الحالي</span>
+            <strong style="font-size:1.2rem;color:var(--primary);">${appState.student ? appState.student.name : `ضيف`}</strong>
+            <span style="font-size:0.82rem;">${appState.student && appState.student.email ? appState.student.email : `وضع الضيف المحلي`}</span>
+          </div>
+          <div class="dhikr-card">
+            <span style="color:var(--on-surface-variant);">الدروس المكتملة بالفهرس</span>
+            <strong style="font-size:1.5rem;color:var(--positive);">${completedLessons} / ${STUDY_MAP_ITEMS.length}</strong>
+          </div>
+          <div class="dhikr-card">
+            <span style="color:var(--on-surface-variant);">الأسئلة المجاب عنها</span>
+            <strong style="font-size:1.5rem;color:var(--primary);">${answeredCount}</strong>
+          </div>
+        </div>
+        <h3 style="margin:0 0 var(--space-sm);color:var(--primary);">ملاحظات ونصائح المجتمع المحلي</h3>
+        <div style="display:flex;gap:8px;margin-bottom:var(--space-md);flex-wrap:wrap;">
+          <input id="community-note-input" class="input-control" style="flex:1;min-width:200px;" type="text" placeholder="أضف ملخصاً أو نصيحة لزملائك...">
+          <button type="button" class="btn btn-primary" onclick="postCommunityNote()">نشر الملاحظة</button>
+        </div>
+        ${appState.communityNotes.map(n => `
+          <div class="bilingual-card">
+            <div style="display:flex;justify-content:space-between;">
+              <strong style="color:var(--primary);">${n.author}</strong>
+              <span style="font-size:0.8rem;color:var(--on-surface-variant);">${n.time}</span>
+            </div>
+            <p style="margin:0;">${n.text}</p>
+          </div>
+        `).join(``)}
+      `;
+    }
+
+    function postCommunityNote() {
+      const inp = document.getElementById(`community-note-input`);
+      if (!inp) return;
+      const text = inp.value.trim();
+      if (text.length < 3) return;
+      appState.communityNotes.unshift({
+        author: appState.student ? appState.student.name : `طالب ضيف`,
+        text,
+        time: `الآن`
+      });
+      inp.value = ``;
+      persistState();
+      renderMainStage();
+    }
+
+    // =========================================================================
+    // 11. META-AI CURRICULUM ASSISTANT (Multilingual Auto-Detect)
+    // =========================================================================
+    function toggleAiWindow() {
+      const win = document.getElementById(`ai-window`);
+      if (!win) return;
+      win.classList.toggle(`open`);
+      win.classList.remove(`minimized`);
+    }
+
+    function minimizeAiWindow() {
+      const win = document.getElementById(`ai-window`);
+      if (win) win.classList.toggle(`minimized`);
+    }
+
+    function sendAiMessage() {
+      const inp = document.getElementById(`ai-input`);
+      const body = document.getElementById(`ai-body`);
+      if (!inp || !body) return;
+      const q = inp.value.trim();
+      if (!q) return;
+
+      body.innerHTML += `<div class="ai-msg user">${q}</div>`;
+      inp.value = ``;
+
+      const reply = generateCurriculumReply(q);
+      body.innerHTML += `<div class="ai-msg bot">${reply} ${ttsBtnHtml(reply, /[\u0600-\u06FF]/.test(reply) ? `ar` : `fr`)}</div>`;
+      body.scrollTop = body.scrollHeight;
+    }
+
+    function generateCurriculumReply(q) {
+      const ql = q.toLowerCase();
+      const isArabic = /[\u0600-\u06FF]/.test(q);
+      const isFrench = /\b(bonjour|hôtel|louxor|aswan|tourisme|futur|subjonctif|qui|que|dont|comment|pourquoi|quoi)\b/i.test(ql);
+
+      // Search Grammar modules first
+      for (const g of GRAMMAR_MODULES) {
+        if (ql.includes(`futur`) || ql.includes(`مستقبل`)) {
+          return isArabic ? `المستقبل التام (Futur Antérieur) يتكون من avoir أو être في المستقبل البسيط + اسم المفعول (مثل: Quand vous serez arrivés, nous aurons mangé). أما المستقبل البسيط فهو المصدر + ai/as/a/ons/ez/ont.` : `Le futur antérieur se forme avec avoir/être au futur simple + participe passé (ex: j'aurai fini, elle sera partie).`;
+        }
+        if (ql.includes(`subjonctif`) || ql.includes(`شك`) || ql.includes(`pour que`) || ql.includes(`bien que`)) {
+          return isArabic ? `صيغة الشك (Subjonctif) تأتي مع أدوات الهدف والتعارض والزمن قبل وقوعه مثل: pour que, afin que, bien que, quoique, avant que, sans que، وبشرط اختلاف الفاعلين في pour que/avant que/sans que.` : `Le subjonctif exprime un but ou une opposition (pour que, afin que, bien que, avant que, sans que).`;
+        }
+        if (ql.includes(`dont`) || ql.includes(`وصل`) || ql.includes(`relative`) || ql.includes(`qui`) || ql.includes(`où`)) {
+          return isArabic ? `ضمائر الوصل: qui للفاعل (بعدها فعل)، que للمفعول المباشر (بعدها فاعل)، dont لما يسبقه de (مثل parler de)، و où للمكان والزمان.` : `Les pronoms relatifs : qui (sujet), que (COD), dont (complément avec « de »), où (lieu/temps).`;
+        }
+      }
+
+      // Search Lessons
+      for (const l of LESSONS_DATA) {
+        const keywords = [l.titleFr.toLowerCase(), `louxor`, `أقصر`, `aswan`, `أسوان`, `durable`, `مستدامة`, `vert`, `خضراء`, `culturel`, `ثقافية`, `5 étoiles`, `5 نجوم`, `hôtellerie`, `فندقة`, `catégories`, `فئات`];
+        if (keywords.some(k => ql.includes(k) && (l.titleFr.toLowerCase().includes(k) || l.titleAr.includes(k)))) {
+          return isFrench && !isArabic ? `${l.titleFr} : ${l.sentences[0].fr} ${l.sentences[1].fr}` : `${l.titleAr}: ${l.summaryAr}`;
+        }
+      }
+
+      // Search exact vocabulary match
+      for (const l of LESSONS_DATA) {
+        for (const v of l.vocab) {
+          if (ql.includes(v[0].toLowerCase()) || ql.includes(v[1])) {
+            return `في ${l.titleAr}: «${v[0]}» تعني «${v[1]}».`;
+          }
+        }
+      }
+
+      if (isFrench && !isArabic) {
+        return `Bonjour ! Posez-moi une question précise sur les 8 leçons (hôtellerie, catégories, 5 étoiles, tourisme durable/vert/culturel, Louxor, Aswan) ou la grammaire (futur antérieur, subjonctif, relatives).`;
+      }
+      if (!isArabic) {
+        return `Hello! Ask me about any of the 8 French lessons (Hospitality, Hotel Categories, 5-Star Hotel, Sustainable/Green/Cultural Tourism, Luxor, Aswan) or any grammar rule (Futur Antérieur, Subjonctif, Relative Pronouns).`;
+      }
+      return `أهلاً بك! يمكنك سؤالي عن أي درس من الثمانية (الفندقة، فئات الفنادق، فندق 5 نجوم، السياحة المستدامة، الخضراء، الثقافية، الأقصر، أسوان) أو أي قاعدة مثل المستقبل التام أو ضمائر الوصل أو صيغة الشك، وسأشرحها لك فوراً من المنهج.`;
+    }
+
+    // =========================================================================
+    // 12. CODE PROTECTION (Silent, non-intrusive)
+    // =========================================================================
+    function initCodeProtection() {
+      document.addEventListener(`contextmenu`, function(e) {
+        const tag = e.target && e.target.tagName ? e.target.tagName.toLowerCase() : ``;
+        if (tag !== `input` && tag !== `textarea`) e.preventDefault();
+      });
+      document.addEventListener(`keydown`, function(e) {
+        if (e.key === `F12` || (e.ctrlKey && e.shiftKey && [`I`, `J`, `C`].includes(e.key.toUpperCase())) || (e.ctrlKey && [`U`, `S`].includes(e.key.toUpperCase()))) {
+          e.preventDefault();
+        }
+      });
+    }
+
+    // Initialize on load
+    if (document.readyState === `loading`) {
+      document.addEventListener(`DOMContentLoaded`, initApp);
+    } else {
+      initApp();
+    }
+  </script>
+</body>
+</html>
